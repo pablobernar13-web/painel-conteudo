@@ -414,11 +414,34 @@ Linha 2 (pequena): Feliz Natal.`,
   legenda:`Feliz Natal.
 Esse perfil começou há poucas semanas e cada pessoa que acompanha faz diferença.
 Me segue que em 2027 eu mostro mais de IA, ISO e PPP na prática.`,
-  nota:`Dia leve de Natal. Postar o que der, sem pressão.`}
+  nota:`Dia leve de Natal. Postar o que der, sem pressão.`},
+
+ {n:23,pilar:"Post imagem: voluntariado Projeto Pescar",gravar:"2026-12-15",postar:"2026-12-15",onde:"FOTO: você dando aula no Projeto Pescar (a do encontro Missão Possível). Enquadramento: você em primeiro plano, de frente ou de lado, com quadro ou slide ao fundo. Alunos menores só de costas ou fora de foco; se der para identificar o rosto de algum, cortar ou desfocar antes de postar. Sem nome de escola visível. Vertical 4:5",
+  tela:"Do sonho ao primeiro passo: o que eu ensinei a jovens.",
+  texto:`Tela 1 (a foto): foto ocupando a tela toda, leve escurecida. Texto branco, sem serifa, terço inferior.
+Linha 1 (grande): Do sonho ao primeiro passo: o que eu ensinei a jovens.
+Linha 2 (pequena): Voluntariado no Projeto Pescar.
+
+Tela 2 (fundo liso escuro, texto branco):
+Gestão de projetos para quem está começando.
+1. What? O que eu quero fazer.
+2. So what? Consigo? O que dá para começar agora e o que leva mais tempo.
+3. Now what? O que eu faço hoje: escolho um tema e começo.
+
+Tela 3 (fundo liso escuro, texto branco):
+No Viva HUB Pescar 2026, a Fundação registrou 244 participações. Os professores estimam alcance de 2.240 jovens. Fonte: Fundação Projeto Pescar.`,
+  final:"Me segue que eu mostro como a gestão de projetos aparece fora do escritório também.",
+  legenda:`Do sonho ao primeiro passo.
+Neste ano fui voluntário no Projeto Pescar, no encontro Missão Possível, e conversei com jovens usando a mesma lógica que uso em projetos: What, So what, Now what. O que eu quero fazer, se consigo e o que faço agora.
+Um sonho vira ação quando tem o primeiro passo definido. Aprendi tanto quanto ensinei.
+O Viva HUB Pescar 2026 somou 244 participações (199 jovens e 45 professores), com alcance estimado de 2.240 jovens. Obrigado, [@ a confirmar], pela confiança e pela parceria.
+Me segue que eu mostro como a gestão de projetos aparece fora do escritório também.`,
+  nota:`PENDENTE: (1) trocar [@ a confirmar] pelo @ oficial da Fundação (abrir projetopescar.org.br, ícone do Instagram no rodapé) e marcar também na foto; (2) colocar a foto dele dando aula; (3) desfocar ou cortar menores identificáveis; (4) não citar nome da escola. Números são do relatório público da Fundação (Viva HUB 2026, satisfação 93% com 43 respostas, se quiser usar). Não usar fotos do PDF com rostos de jovens. Carrossel: 3 telas.`}
 ];
 
 /* ---------- STORIES: o que postar em cada dia ---------- */
 const STORIES={
+ "2026-12-15":[["Tarde","Foto dele dando aula no Projeto Pescar (menores de costas ou desfocados, sem nome de escola)","Hoje no feed: meu voluntariado no Projeto Pescar. Conversei com jovens sobre gestão de projetos, do sonho ao primeiro passo.",""],["Tarde","Print do slide de resultados do Viva HUB Pescar 2026 (244 participações, 2.240 jovens), sem rostos","Viva HUB Pescar 2026: 244 participações. Os professores estimam alcance de 2.240 jovens. Fonte: Fundação Projeto Pescar.","Enquete: “Você já foi voluntário?” Já fui / Quero ser"],["Noite","Card de texto ou foto simples","Obrigado à Fundação Projeto Pescar [@ a confirmar] pela parceria neste ano.","Marcar o @ da Fundação"]],
  "2026-12-16":[["Manhã","Foto do café","Bom dia. Hoje saiu vídeo novo: entrei no sistema de gestão da empresa.",""],["12h20","Compartilhar o vídeo de hoje (n:11)","Entrei oficialmente no sistema de gestão. O que você quer ver de ISO por dentro?","Caixinha: “O que você quer ver de ISO?”"],["Noite","Clip de 5 s da academia","Treino feito.",""]],
  "2026-12-17":[["Manhã","Foto do café","Quinta. Hoje eu gravo sobre iluminação pública e PPP.",""],["Tarde","Selfie no carro parado (sem gravar nada de trabalho na tela)","Gravando o vídeo de amanhã. Pergunta: você sabia que a contribuição de iluminação pode pagar câmera?","Enquete: Sabia / Não sabia"],["Noite","Clip de 5 s da natação","Quinta, natação.",""],["Tarde","Print da manchete da DQS Brasil (fonte visível), sem cortar o link","Notícia: certificados ISO 9001:2015 devem valer até 30/09/2029 (previsão, sujeita à confirmação). Fonte: DQS Brasil. Minha leitura: prazo longo não é desculpa pra deixar pra depois.","Enquete: “Sua empresa já fez gap analysis?” Sim / Ainda não"]],
  "2026-12-18":[["Manhã","Foto do café","Sexta. Hoje o assunto é iluminação pública e câmera.",""],["12h20","Compartilhar o vídeo de hoje (n:12)","Taxa de iluminação pagando câmera: como isso entra numa PPP que já existe?","Enquete: “Você já viu videomonitoramento em contrato de iluminação?” Sim / Não"],["Noite","Print do relógio da corrida, com km e tempo","Treino feito. Amanhã tem vídeo sobre corrida e prazo.",""]],
@@ -445,6 +468,7 @@ const BROLL={
  "2026-12-27":["Clips da marmita e do balanço do ano (stories)"]
 };
 const EXTRAS=[
+ {d:"2026-12-15",id:"t-d12-img-n23",txt:"Post n:23 (Projeto Pescar): colocar a foto dele dando aula, conferir o @ da Fundação em projetopescar.org.br, desfocar ou cortar menores identificáveis, postar e fazer os stories (10 min)"},
  {d:"2026-12-16",id:"t-d12-gravar-n11",txt:"Ontem à noite: gravar o n:11. Hoje postar às 12h15 e compartilhar nos stories às 12h20"},
  {d:"2026-12-16",id:"t-d12-drive",txt:"Indicar as imagens do Google Drive (quando o conector estiver ligado) para trocar os tipos de b-roll indicados no painel pelas imagens reais"},
  {d:"2026-12-17",id:"t-d12-ec132",txt:"Antes de gravar o n:12: conferir o texto literal da EC 132/2023 (art. 149-A da CF) em planalto.gov.br/ccivil_03/Constituicao/Emendas/Emc/emc132.htm e ajustar a frase se divergir"},
@@ -485,4 +509,4 @@ const NOTICIAS=[
  {data:"2026-12-02",titulo:"OpenAI libera o agente Dots para o ChatGPT Plus (US$ 20) no mundo, com painel de atividade para acompanhar e parar tarefas",fonte:"TechCrunch",link:"https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",resumo:"O agente roda em computador virtual próprio, lembra preferências de conversas anteriores, integra com mais de 10 mil apps e monitora páginas e contas; liberação gradual.",angulo:"Story: teste simples de PMO, pedir ao agente para monitorar uma página pública de normas ou editais e resumir mudanças toda semana, mostrando o painel de atividade e o que conferir antes de confiar."}
 ];
 
-const START="2026-12-16", END="2026-12-28";
+const START="2026-12-15", END="2026-12-28";

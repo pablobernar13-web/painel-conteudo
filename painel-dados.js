@@ -362,21 +362,73 @@ A cidade inteligente começa no básico funcionando.`,
 Lâmpada, LED, telegestão, câmera e sensor: a PPP de iluminação virou plataforma.
 Mas a base precisa funcionar primeiro: poste aceso, indicador em dia.
 Me segue que eu continuo essa série.`,
-  nota:`Sigilo: tendência do setor; sem município, concessionária, pessoa, tribunal, cláusula numerada, valor real ou papel seu. Se for citar a emenda (art. 149-A da CF, EC 132/2023), só depois de conferir o texto. Passar pelo social-media antes de postar.`}
+  nota:`Sigilo: tendência do setor; sem município, concessionária, pessoa, tribunal, cláusula numerada, valor real ou papel seu. Se for citar a emenda (art. 149-A da CF, EC 132/2023), só depois de conferir o texto. Passar pelo social-media antes de postar.`},
+
+ {n:19,pilar:"Post imagem: gestão e ISO",gravar:"2026-12-17",postar:"2026-12-17",onde:"FOTO: você sentado à mesa de trabalho, de lado ou de costas, notebook aberto com a tela apagada ou fora de foco, caderno ao lado. Sem terceiros, sem nada legível. Formato vertical 4:5",
+  tela:"Documento pronto não é prática implantada.",
+  texto:`Montagem (1 imagem): foto ocupando a tela toda, com leve escurecida. Texto branco, fonte sem serifa, alinhado à esquerda, no terço inferior.
+
+Linha 1 (grande): Documento pronto não é prática implantada.
+Linha 2 (pequena): Auditoria pergunta o que acontece, não o que está escrito.`,
+  final:"Me segue que eu mostro como eu faço essa checagem na prática.",
+  legenda:`Documento pronto não é prática implantada.
+O auditor não pergunta o que está escrito. Pergunta o que acontece no dia a dia.
+Por isso eu sempre separo o que está no papel do que alguém realmente faz.
+Me segue que eu mostro como eu faço essa checagem na prática.`,
+  nota:`Post de imagem, sem gravar vídeo. Frase é opinião de método, sem dado de cliente.`},
+
+ {n:20,pilar:"Post imagem: notícia comentada (IA)",gravar:"2026-12-20",postar:"2026-12-20",onde:"FOTO: mesa com notebook fechado e caderno, luz natural, sem tela legível. Alternativa: foto sua de costas olhando a janela",
+  tela:"58% dizem: revisar o agente dá mais trabalho que fazer.",
+  texto:`Carrossel de 2 telas, fundo escuro liso, texto branco, fonte sem serifa.
+
+Tela 1: 58% dizem: revisar o agente dá mais trabalho que fazer.
+Tela 2: Eu concordo em parte: quando ninguém definiu o que ele entrega, revisar pesa. Fonte: EY, via Baguete, 10/12/2026.`,
+  final:"Me segue que eu mostro como eu defino o que o agente entrega antes de revisar.",
+  legenda:`Seis em cada dez trabalhadores (58%) dizem que revisar o trabalho de agentes de IA dá mais esforço que fazer a tarefa, segundo a EY (via Baguete, 10/12/2026).
+Eu concordo em parte: sem dizer o que o agente entrega, revisar dá mais trabalho que fazer.
+Por isso eu defino a entrega antes e deixo quem escreve separado de quem revisa.
+Me segue que eu mostro como eu faço.
+Fonte: baguete.com.br/noticias/ey-58-dos-trabalhadores-dizem-que-agentes-de-ia-nao-ajudam`,
+  nota:`Conferir o link e se o número 58% e a frase sobre revisão estão na matéria antes de postar. Opinião é sua, não promete nada que a fonte não traga. Sem dado de cliente.`},
+
+ {n:21,pilar:"Post imagem: PPP de iluminação",gravar:"2026-12-21",postar:"2026-12-21",onde:"FOTO: poste de rua aceso ao entardecer, de baixo para cima, sem placa de cidade, sem pessoas nem carros identificáveis. Alternativa: banco de imagem de poste genérico",
+  tela:"Poste aceso vem antes de qualquer câmera.",
+  texto:`Carrossel de 2 telas, mesma foto com escurecida, texto branco, fonte sem serifa.
+
+Tela 1: Poste aceso vem antes de qualquer câmera.
+Tela 2: Quem trabalha com PPP de iluminação discute câmera e sensor. Mas a base é poste aceso e indicador em dia.`,
+  final:"Me segue que eu continuo mostrando o que muda nas PPPs de iluminação.",
+  legenda:`Poste aceso vem antes de qualquer câmera.
+Quem trabalha com PPP de iluminação está discutindo câmera, sensor e cidade inteligente.
+Mas a plataforma só funciona se a base funcionar: poste aceso, indicador em dia.
+Me segue que eu continuo mostrando o que muda nas PPPs de iluminação.`,
+  nota:`Tendência do setor, sem município, concessionária, pessoa, tribunal, cláusula, valor ou papel seu. Sem citar a emenda constitucional neste post. Combina com o Reel n:18 de 27/12.`},
+
+ {n:22,pilar:"Post imagem: Natal (leve)",gravar:"2026-12-24",postar:"2026-12-24",onde:"FOTO: algo simples do seu dia, por exemplo café na mesa, caneca com luz da janela ou foto sua de costas. Sem tela de trabalho, sem terceiros",
+  tela:"Obrigado por acompanhar. Em 2027 tem mais.",
+  texto:`Montagem (1 imagem): foto com leve escurecida, texto branco, fonte sem serifa, centralizado.
+
+Linha 1 (grande): Obrigado por acompanhar. Em 2027 tem mais.
+Linha 2 (pequena): Feliz Natal.`,
+  final:"Me segue que em 2027 eu mostro mais de IA, ISO e PPP na prática.",
+  legenda:`Feliz Natal.
+Esse perfil começou há poucas semanas e cada pessoa que acompanha faz diferença.
+Me segue que em 2027 eu mostro mais de IA, ISO e PPP na prática.`,
+  nota:`Dia leve de Natal. Postar o que der, sem pressão.`}
 ];
 
 /* ---------- STORIES: o que postar em cada dia ---------- */
 const STORIES={
  "2026-12-16":[["Manhã","Foto do café","Bom dia. Hoje saiu vídeo novo: entrei no sistema de gestão da empresa.",""],["12h20","Compartilhar o vídeo de hoje (n:11)","Entrei oficialmente no sistema de gestão. O que você quer ver de ISO por dentro?","Caixinha: “O que você quer ver de ISO?”"],["Noite","Clip de 5 s da academia","Treino feito.",""]],
- "2026-12-17":[["Manhã","Foto do café","Quinta. Hoje eu gravo sobre iluminação pública e PPP.",""],["Tarde","Selfie no carro parado (sem gravar nada de trabalho na tela)","Gravando o vídeo de amanhã. Pergunta: você sabia que a contribuição de iluminação pode pagar câmera?","Enquete: Sabia / Não sabia"],["Noite","Clip de 5 s da natação","Quinta, natação.",""]],
+ "2026-12-17":[["Manhã","Foto do café","Quinta. Hoje eu gravo sobre iluminação pública e PPP.",""],["Tarde","Selfie no carro parado (sem gravar nada de trabalho na tela)","Gravando o vídeo de amanhã. Pergunta: você sabia que a contribuição de iluminação pode pagar câmera?","Enquete: Sabia / Não sabia"],["Noite","Clip de 5 s da natação","Quinta, natação.",""],["Tarde","Print da manchete da DQS Brasil (fonte visível), sem cortar o link","Notícia: certificados ISO 9001:2015 devem valer até 30/09/2029 (previsão, sujeita à confirmação). Fonte: DQS Brasil. Minha leitura: prazo longo não é desculpa pra deixar pra depois.","Enquete: “Sua empresa já fez gap analysis?” Sim / Ainda não"]],
  "2026-12-18":[["Manhã","Foto do café","Sexta. Hoje o assunto é iluminação pública e câmera.",""],["12h20","Compartilhar o vídeo de hoje (n:12)","Taxa de iluminação pagando câmera: como isso entra numa PPP que já existe?","Enquete: “Você já viu videomonitoramento em contrato de iluminação?” Sim / Não"],["Noite","Print do relógio da corrida, com km e tempo","Treino feito. Amanhã tem vídeo sobre corrida e prazo.",""]],
- "2026-12-19":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["12h20","Compartilhar o vídeo de hoje (n:13)","Correr me ensinou sobre prazo.","Slider: “Quantos km você corre por semana?”"],["Fim da tarde","Selfie ou foto do sábado","O que você faz pra desligar no fim de semana?","Caixinha de perguntas"]],
- "2026-12-20":[["Manhã","Clip de 5 s do cardio","Domingo: cardio, marmitas e gravação da semana.",""],["Tarde","Foto das marmitas prontas e clips do preparo (também servem de b-roll do n:16)","Cinco almoços prontos.","Enquete: “Você faz marmita?” Sim / Não"],["Noite","Foto do celular montado pra gravar","Gravando os vídeos da semana que vem.",""]],
- "2026-12-21":[["Manhã","Foto do café","Segunda. Qual é a primeira tarefa da sua semana?","Caixinha de perguntas"],["Tarde","Clip da academia","Bastidor da semana.",""],["Noite","Print da tela de um agente sem dado (prepara o vídeo de amanhã)","Amanhã eu mostro o que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “Você usa IA no trabalho?” Uso / Ainda não"]],
- "2026-12-22":[["Manhã","Foto da mesa, sem tela legível","Bom dia. Hoje o vídeo é sobre IA no trabalho de gestão.",""],["12h20","Compartilhar o vídeo de hoje (n:14)","O que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “A IA deve decidir sozinha?” Não / Depende"],["Noite","Clip da academia","Treino feito.",""]],
- "2026-12-23":[["Manhã","Foto do café","Quarta. Hoje o vídeo é sobre PPP de iluminação e aditivo.",""],["12h20","Compartilhar o vídeo de hoje (n:15)","Aditivo com muita coisa nova de uma vez: arroz e feijão primeiro.","Caixinha: “Qual dúvida você tem sobre PPP de iluminação?”"],["Noite","Clip de 5 s da natação ou da corrida (opcional)","Última semana antes do Natal.",""]],
+ "2026-12-19":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["12h20","Compartilhar o vídeo de hoje (n:13)","Correr me ensinou sobre prazo.","Slider: “Quantos km você corre por semana?”"],["Fim da tarde","Selfie ou foto do sábado","O que você faz pra desligar no fim de semana?","Caixinha de perguntas"],["Noite","Card de texto com a fonte (ABCIP, Panorama 2025)","Notícia: contratos de concessão de iluminação pública foram de 17 em 2019 para 146 em 2025, segundo a ABCIP (Panorama 2025). Fonte: Jovem Pan. Minha leitura: o setor cresceu rápido, e quem entende o contrato vai ter trabalho.","Enquete: “Sua cidade já tem PPP de iluminação?” Sim / Não sei"]],
+ "2026-12-20":[["Manhã","Clip de 5 s do cardio","Domingo: cardio, marmitas e gravação da semana.",""],["Tarde","Foto das marmitas prontas e clips do preparo (também servem de b-roll do n:16)","Cinco almoços prontos.","Enquete: “Você faz marmita?” Sim / Não"],["Noite","Foto do celular montado pra gravar","Gravando os vídeos da semana que vem.",""],["Tarde","Print da manchete (Crypto Briefing, 08/12), fonte visível","Notícia: guia da Anthropic diz que aprovação e revisão de segurança travam agente de IA mais que o protótipo. Fonte: Crypto Briefing. Minha leitura: em gestão é igual, o controle vem antes do piloto.","Enquete: “O que trava mais IA na sua empresa?” Aprovação / Falta de tempo"]],
+ "2026-12-21":[["Manhã","Foto do café","Segunda. Qual é a primeira tarefa da sua semana?","Caixinha de perguntas"],["Tarde","Clip da academia","Bastidor da semana.",""],["Noite","Print da tela de um agente sem dado (prepara o vídeo de amanhã)","Amanhã eu mostro o que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “Você usa IA no trabalho?” Uso / Ainda não"],["Meio-dia","Print da manchete (CNN Brasil, 15/12), fonte visível","Notícia: a PPP de esgoto de R$ 6,3 bi no Ceará foi a leilão de novo, com dois grupos apresentando propostas. Fonte: CNN Brasil. Minha leitura: o resultado depende também de como o edital reparte o risco.","Enquete: “Quem deve ficar com o risco?” Público / Privado"]],
+ "2026-12-22":[["Manhã","Foto da mesa, sem tela legível","Bom dia. Hoje o vídeo é sobre IA no trabalho de gestão.",""],["12h20","Compartilhar o vídeo de hoje (n:14)","O que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “A IA deve decidir sozinha?” Não / Depende"],["Noite","Clip da academia","Treino feito.",""],["Tarde","Print da manchete (Microsoft Message Center, 03/12), fonte visível","Notícia: o Planner Agent do Copilot passa a atribuir tarefas e resumir pendências. Fonte: Microsoft Message Center. Minha leitura: útil, mas quem cobra alguém confere antes o que a IA sugeriu.","Enquete: “Você deixaria a IA atribuir tarefas?” Sim / Não"]],
+ "2026-12-23":[["Manhã","Foto do café","Quarta. Hoje o vídeo é sobre PPP de iluminação e aditivo.",""],["12h20","Compartilhar o vídeo de hoje (n:15)","Aditivo com muita coisa nova de uma vez: arroz e feijão primeiro.","Caixinha: “Qual dúvida você tem sobre PPP de iluminação?”"],["Noite","Clip de 5 s da natação ou da corrida (opcional)","Última semana antes do Natal.",""],["Tarde","Card de texto (não usar print da manchete: traz o nome da cidade)","Notícia: em 27/11 um consórcio venceu o leilão de uma concessão de iluminação pública na B3. Fonte: B3. Minha leitura: depois do leilão começa a parte difícil, que é entregar o contrato.","Enquete: “Você acompanha leilão de PPP?” Sim / Não"]],
  "2026-12-24":[["Tarde","Foto pessoal, sem tela de trabalho","Feliz Natal. Obrigado por acompanhar até aqui.",""]],
- "2026-12-26":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["12h20","Compartilhar o vídeo de hoje (n:16)","Todo domingo eu entrego um projeto de cinco almoços.","Enquete: “Você planeja a semana no domingo?” Sim / Não"],["Fim da tarde","Selfie ou foto do dia","Pós-Natal: o que você faz pra voltar à rotina?","Caixinha de perguntas"]],
+ "2026-12-26":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["12h20","Compartilhar o vídeo de hoje (n:16)","Todo domingo eu entrego um projeto de cinco almoços.","Enquete: “Você planeja a semana no domingo?” Sim / Não"],["Fim da tarde","Selfie ou foto do dia","Pós-Natal: o que você faz pra voltar à rotina?","Caixinha de perguntas"],["Tarde","Print da manchete (TechCrunch, 02/12), fonte visível","Notícia: a OpenAI liberou o agente Dots no ChatGPT Plus. Fonte: TechCrunch. Minha leitura: com agente, o que importa é conseguir ver o que ele fez.","Enquete: “Você já usou agente de IA?” Já / Ainda não"]],
  "2026-12-27":[["Manhã","Clip de 5 s do cardio","Domingo: cardio e marmitas. Amanhã sai a ISO 9001:2026.",""],["12h20","Compartilhar o vídeo de hoje (n:18)","Do poste à cidade inteligente.","Caixinha: “O que você quer ver em 2027?”"],["Tarde","Foto das marmitas e clips do preparo","Marmita da semana pronta.",""],["Noite","Foto do dia","Balanço do ano: o que eu aprendi em 2026 e o que vem em 2027.",""]],
  "2026-12-28":[["Manhã","Foto do café","Dia de reunião do sistema de gestão e de ISO 9001:2026 no ar.",""],["12h20","Compartilhar o vídeo de hoje (n:17)","ISO 9001:2026: o checklist prático até a auditoria.","Enquete: “Sua empresa já combinou a transição com o certificador?” Sim / Não"],["Fim do dia","Foto da mesa ou do caderno, sem dado legível","Checklist no ar. O primeiro passo é falar com o certificador.","Caixinha: “Qual dúvida você tem sobre a transição da ISO 9001?”"]],
 };
@@ -396,6 +448,10 @@ const EXTRAS=[
  {d:"2026-12-16",id:"t-d12-gravar-n11",txt:"Ontem à noite: gravar o n:11. Hoje postar às 12h15 e compartilhar nos stories às 12h20"},
  {d:"2026-12-16",id:"t-d12-drive",txt:"Indicar as imagens do Google Drive (quando o conector estiver ligado) para trocar os tipos de b-roll indicados no painel pelas imagens reais"},
  {d:"2026-12-17",id:"t-d12-ec132",txt:"Antes de gravar o n:12: conferir o texto literal da EC 132/2023 (art. 149-A da CF) em planalto.gov.br/ccivil_03/Constituicao/Emendas/Emc/emc132.htm e ajustar a frase se divergir"},
+ {d:"2026-12-17",id:"t-d12-img-n19",txt:"Post de imagem n:19: tirar a foto da mesa e montar no Canva ou Instagram (10 min), postar"},
+ {d:"2026-12-20",id:"t-d12-img-n20",txt:"Post de imagem n:20 (notícia EY): conferir o link, tirar a foto e montar (10 min), postar"},
+ {d:"2026-12-21",id:"t-d12-img-n21",txt:"Post de imagem n:21 (poste): tirar a foto do poste e montar o carrossel (10 min), postar"},
+ {d:"2026-12-24",id:"t-d12-img-n22",txt:"Post de imagem n:22 (Natal): foto simples e montar (10 min), postar. Cadência leve"},
  {d:"2026-12-17",id:"t-d12-gravar-n12",txt:"Gravar o n:12 no carro parado (com a EC 132 conferida)"},
  {d:"2026-12-18",id:"t-d12-gravar-n13",txt:"Gravar o n:13 logo depois da corrida"},
  {d:"2026-12-20",id:"t-d12-lote1",txt:"Domingo, lote de 1 hora: gravar n:14, n:15, n:18 e n:16 (b-roll da marmita). Refilmar se precisar"},

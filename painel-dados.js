@@ -10,7 +10,7 @@
    Regras: manter JavaScript válido; textos com crase `...`; não usar crase dentro do texto.
    Ids de vídeo (n) nunca mudam depois de publicados: o progresso marcado depende deles.
    ===================================================================== */
-const PERFIL={seguidores:23,seguidoresData:"19/11 (12 em 17/11)",destaqueNum:454,destaqueTxt:"views nos últimos 30 dias"};
+const PERFIL={seguidores:59,seguidoresData:"15/12",destaqueNum:2900,destaqueTxt:"views nos últimos 30 dias"};
 
 /* ---------- VÍDEOS: texto completo para o teleprompter ---------- */
 const REELS=[
@@ -198,50 +198,212 @@ E no domingo seguinte eu reviso o que não funcionou. Isso tem nome: lição apr
   final:"Salva pra montar a sua no próximo domingo.",
   legenda:`Escopo, prazo, recurso, entrega e lição aprendida.
 Gestão de projetos também serve pra marmita.
-Salva pra montar a sua no próximo domingo.`}
+Salva pra montar a sua no próximo domingo.`},
+
+ {n:11,pilar:"Carreira · bastidor SGI",gravar:"2026-12-15",postar:"2026-12-16",onde:"Casa, terça à noite, rosto. Imagens de apoio: foto do crachá ou da mesa sem dado, print de pasta genérica, clip de 5 s digitando",
+  tela:"Essa semana entrei oficialmente no sistema de gestão da empresa.",
+  texto:`Essa semana entrei oficialmente no sistema de gestão da empresa.
+
+Sistema de gestão é o conjunto de regras que faz a empresa entregar do mesmo jeito toda vez. Processo, documento, indicador e auditoria.
+
+Eu já convivia com isso nos projetos. Agora eu faço parte do time que cuida dele.
+
+O que eu quero te mostrar é o que quase ninguém vê. Como a norma vira rotina. Quem aprova um documento. Como um problema vira ação. E como a auditoria encontra o que ficou só no papel.
+
+Vou contar isso aos poucos, sem expor dado de ninguém.`,
+  final:"Me segue que nos próximos vídeos eu mostro o sistema de gestão por dentro.",
+  legenda:`Essa semana entrei oficialmente no sistema de gestão da empresa.
+Sistema de gestão é o que faz a empresa entregar do mesmo jeito toda vez.
+Nos próximos vídeos eu mostro como a norma vira rotina, sem expor dado de ninguém.
+Me segue pra acompanhar por dentro.`,
+  nota:"Sem dado interno, sem nome de cliente e sem tela com documento real. Gravar hoje à noite (15/12) para postar amanhã às 12h15."},
+
+ {n:12,pilar:"Iluminação pública + PPP",gravar:"2026-12-17",postar:"2026-12-18",onde:"Carro parado, rosto. Imagens de apoio: slide com a referência ao art. 149-A da Constituição (só depois de conferir o texto), b-roll genérico de poste e câmera urbana (banco ou foto própria, sem placa de cidade)",
+  tela:"Uma emenda constitucional já permite pagar câmera com a contribuição de iluminação.",
+  texto:`Uma emenda constitucional já permite pagar câmera com a contribuição de iluminação. Mas como isso entra numa PPP que já existe?
+
+A Emenda 132 de 2023 mexeu no artigo 149-A da Constituição. A contribuição de iluminação pública pode custear também sistemas de monitoramento para segurança e preservação de logradouros. [conferir o texto literal antes de gravar]
+
+Quem trabalha com PPP de iluminação está discutindo dois caminhos.
+
+Um: reequilíbrio. É um aditivo de escopo, que mexe na contraprestação, nos indicadores e nos anexos.
+
+Dois: atividades relacionadas, as receitas acessórias. Funciona quando o contrato prevê o poder concedente como único usuário.
+
+Nenhum dos dois é automático. O que passa depende de como o contrato foi escrito.`,
+  final:"Me segue que nos próximos vídeos eu mostro o que costuma travar esse aditivo.",
+  legenda:`Uma emenda constitucional já permite pagar câmera com a contribuição de iluminação.
+O desafio é como isso entra numa PPP que já está rodando.
+O setor discute dois caminhos: reequilíbrio ou atividades relacionadas.
+Nenhum é automático: depende de como o contrato foi escrito.
+Me segue que eu continuo essa série.`,
+  nota:`CONFERIR ANTES DE GRAVAR: texto literal da EC 132/2023 (art. 149-A da CF) em planalto.gov.br/ccivil_03/Constituicao/Emendas/Emc/emc132.htm. Hoje só temos fonte secundária; se o texto divergir, ajustar a frase ou cortar. Sigilo: não citar município, concessionária, pessoa, tribunal, cláusula numerada nem valor; falar como tendência do setor. Passar pelo social-media antes de postar.`},
+
+ {n:13,pilar:"Reflexão",gravar:"2026-12-18",postar:"2026-12-19",onde:"Logo depois da corrida, ainda na rua, rosto. Imagens de apoio: clip do relógio com os km, clip de natação (sábado)",
+  tela:"Correr me ensinou mais sobre prazo do que o MBA.",
+  texto:`Correr me ensinou mais sobre prazo do que o MBA.
+
+No MBA eu aprendi a montar o cronograma. Na rua eu aprendi o que acontece quando ignoro o ritmo.
+
+Se eu saio forte demais nos primeiros quilômetros, eu pago no final. Todo corredor sabe disso. Todo gerente de projeto esquece.
+
+Projeto atrasa do mesmo jeito. A equipe corre no começo, o gás acaba, e o prazo cobra no fim.
+
+O que eu faço: defino o ritmo antes de largar e confiro a cada quilômetro. No projeto, a cada semana. Se não dá pra manter, eu ajusto cedo.
+
+Prazo é ritmo repetido, não esforço heroico.`,
+  final:"Me segue pra ver como eu levo o ritmo da corrida pro trabalho.",
+  legenda:`Correr me ensinou mais sobre prazo do que o MBA.
+Quem sai forte demais paga no final, na rua e no projeto.
+Defina o ritmo antes de largar e confira toda semana.
+Me segue pra ver como eu levo isso pro trabalho.`,
+  nota:"Se quiser, cite o seu km ou tempo real da corrida de hoje no 3º parágrafo: [km/tempo]."},
+
+ {n:14,pilar:"IA no trabalho",gravar:"2026-12-20",postar:"2026-12-22",onde:"Casa, rosto (gravar no lote de domingo). Imagem de apoio: tela de um agente rodando, SEM dado de cliente (demo curta, a única de IA da semana)",
+  tela:"O que a IA faz no meu trabalho de gestão e o que ela nunca vai fazer.",
+  texto:`O que a IA faz no meu trabalho de gestão e o que ela nunca vai fazer.
+
+O que ela faz: organiza documento, compara versão de norma, rascunha texto, aponta o que está faltando. Trabalho de semanas vira trabalho de dias.
+
+O que ela nunca vai fazer: decidir por mim. Assinar. Responder por um resultado. Entender o contexto da empresa que não está escrito em lugar nenhum.
+
+Por isso eu sigo duas regras. Quem escreve não revisa o próprio trabalho. E quando falta informação, a IA marca a confirmar em vez de inventar.
+
+A IA acha. Eu decido.`,
+  final:"Me segue que eu mostro, passo a passo, como eu organizo essa equipe de agentes.",
+  legenda:`O que a IA faz no meu trabalho de gestão: organiza, compara, rascunha, aponta o que falta.
+O que ela nunca faz: decidir, assinar, responder pelo resultado.
+Quem escreve não revisa. Falta dado? A IA marca a confirmar.
+Me segue que eu mostro como eu organizo isso.`,
+  nota:"Tela do agente sem nome de cliente, de documento ou de PPP. Sem número interno. Só 1 demo de IA na semana."},
+
+ {n:15,pilar:"PPP de IP · videomonitoramento 2/3",gravar:"2026-12-20",postar:"2026-12-23",onde:"Casa, rosto (lote de domingo). Imagens de apoio: animação de lista de escopos só com texto, foto de documento borrado (sem texto legível)",
+  tela:"Aditivo com escopo demais: o controle pode derrubar parte.",
+  texto:`Aditivo com escopo demais: o controle pode derrubar parte.
+
+Quem trabalha com PPP de iluminação está discutindo como pôr videomonitoramento num contrato que já está rodando. E tem uma lição que se repete.
+
+Quando o aditivo traz muita coisa nova de uma vez, o controle tende a travar. Inovação só é bem-vinda quando o arroz e feijão está bem feito: iluminação funcionando, indicador batendo, medição em dia.
+
+No reequilíbrio, o risco é o objeto novo, que não existia na licitação. Nas atividades relacionadas, o risco é a redação: contrato vago tende a ser barrado.
+
+No fim, quem fiscaliza compara: câmera pelo contrato comum ou pela PPP. Essa conta decide. [valores de comparação, se for citar]
+
+Então vá por partes.`,
+  final:"Me segue que nos próximos vídeos eu mostro por que a PPP de iluminação virou plataforma de cidade.",
+  legenda:`Aditivo com escopo demais: o controle pode derrubar parte.
+Inovação só entra bem quando o básico está bem feito.
+Reequilíbrio e atividades relacionadas têm riscos diferentes.
+Vá por partes. Me segue que eu continuo essa série.`,
+  nota:`CONFERIR: o caso dos mais de dez escopos vem de conversa de trabalho; no vídeo está como tendência ("costuma"). Se tiver fonte pública, citar na legenda; se não, manter só assim. Valores de comparação de custo ficam em [colchete]: não falar número real. Sigilo: sem município, concessionária, pessoa, tribunal, cláusula numerada ou papel seu. Passar pelo social-media antes de postar.`},
+
+ {n:16,pilar:"Rotina + gestão",gravar:"2026-12-20",postar:"2026-12-26",onde:"Filmar o preparo das marmitas no domingo 20 (sem fala) e gravar a voz no carro parado em 23/12. Imagens: clips de preparo e da lista de compras (escopo, prazo, entrega)",
+  tela:"Todo domingo eu entrego um projeto de cinco almoços.",
+  texto:`Todo domingo eu entrego um projeto de cinco almoços.
+
+O escopo é a lista de compras. O que não está na lista não entra no carrinho.
+
+O prazo é o domingo. Em cerca de [X] horas, tudo cozido, porcionado e na geladeira.
+
+A entrega é de quarta-feira a sexta, quando eu abro a marmita e descubro se o planejamento funcionou.
+
+Se faltou tempero, se sobrou arroz, eu anoto. No domingo seguinte, ajusto.
+
+É assim que eu trabalho em projeto: escopo claro, prazo curto e ajuste a cada entrega.`,
+  final:"Me segue pra ver como a rotina e o trabalho usam o mesmo método.",
+  legenda:`Todo domingo eu entrego um projeto de cinco almoços.
+Escopo: a lista de compras. Prazo: domingo. Entrega: quarta a sexta.
+Se algo não funcionou, eu anoto e ajusto na semana seguinte.
+Me segue pra ver a rotina e o trabalho com o mesmo método.`,
+  nota:"Preencher [X] com o tempo real que a marmita leva. Gancho diferente do #10 (que já usa Planejo marmita igual planejo projeto) para não repetir. Pode usar o #10 como referência de estilo."},
+
+ {n:17,pilar:"ISO · data fixa",gravar:"2026-12-26",postar:"2026-12-28",onde:"Casa, rosto (sábado 26, pronto antes do dia 28 (dia da reunião do SGI, sem tempo pra gravar)). Imagens de apoio: slides do checklist de transição (uma etapa por slide), print da página da norma sem trecho extenso, calendário com o prazo [30/09/2029, confirmar com o certificador]",
+  tela:"ISO 9001:2026: o checklist para chegar pronto na auditoria.",
+  texto:`ISO 9001:2026: o checklist para chegar pronto na auditoria.
+
+A norma já mudou e eu já falei disso aqui. Hoje é o checklist.
+
+Primeiro: pergunte ao certificador em qual auditoria a transição entra e qual o prazo final. Eu não chuto data, eu confirmo.
+
+Segundo: análise de lacunas. Ponha a versão 2015 do seu sistema do lado da 2026 e marque o que falta.
+
+Terceiro: atualize só o que a lacuna mostrou. Política, objetivos, riscos, procedimentos. Não reescreva o que já funciona.
+
+Quarto: a liderança tem que saber explicar o sistema, porque o auditor pergunta pra ela.
+
+Quinto: faça a auditoria interna e a análise crítica já na versão nova, antes da externa, e guarde as evidências.
+
+Se a sua auditoria é em maio, janeiro é o mês de começar.`,
+  final:"Me segue que eu mostro cada etapa desse checklist nos próximos vídeos.",
+  legenda:`ISO 9001:2026: o checklist prático até a auditoria.
+1. Confirmar com o certificador o prazo da transição.
+2. Análise de lacunas, 2015 x 2026.
+3. Atualizar só o que a lacuna mostrou.
+4. Preparar a liderança para a auditoria.
+5. Auditoria interna e análise crítica na versão nova, com evidências.
+Me segue que eu detalho cada etapa.`,
+  nota:`CONFERIR ANTES DE GRAVAR: prazo de transição (30/09/2029, publicada em 16/09/2026) e data limite de certificação na versão nova com o certificador (ex.: DQS ou LRQA). Se algo divergir, ajustar a fala e a legenda; o que não estiver confirmado fica em [colchete]. Fonte: ISO/TC 176/SC 2. O checklist em carrossel (I1) pode virar post separado em janeiro.`},
+
+ {n:18,pilar:"PPP de IP · cidades inteligentes 3/3",gravar:"2026-12-20",postar:"2026-12-27",onde:"Casa, rosto (lote de domingo 20). Imagens de apoio: b-roll genérico de rua à noite e postes (banco ou foto própria, sem placa de cidade), slide com linha do tempo: poste, LED, telegestão, câmera e sensores",
+  tela:"Seu poste de rua virou plataforma de câmera e sensor.",
+  texto:`Seu poste de rua virou plataforma de câmera e sensor.
+
+Quem trabalha com PPP de iluminação está vendo essa mudança. Primeiro o contrato era trocar lâmpada. Depois veio o LED. Depois a telegestão, que mostra cada ponto em tempo real. Agora, câmera e sensor.
+
+Por que o poste? Ele já está em toda rua, já tem energia e já tem alguém pago pra cuidar dele.
+
+Isso muda o que o contrato precisa prever: bens que voltam ao poder público no fim, desempenho medido, e um anexo próprio para o que é novo.
+
+Mas a plataforma só funciona se a base funcionar. Poste aceso e indicador em dia vêm antes de qualquer câmera.
+
+A cidade inteligente começa no básico funcionando.`,
+  final:"Me segue que em 2027 eu continuo mostrando o que muda nas PPPs de iluminação.",
+  legenda:`Do poste à cidade inteligente.
+Lâmpada, LED, telegestão, câmera e sensor: a PPP de iluminação virou plataforma.
+Mas a base precisa funcionar primeiro: poste aceso, indicador em dia.
+Me segue que eu continuo essa série.`,
+  nota:`Sigilo: tendência do setor; sem município, concessionária, pessoa, tribunal, cláusula numerada, valor real ou papel seu. Se for citar a emenda (art. 149-A da CF, EC 132/2023), só depois de conferir o texto. Passar pelo social-media antes de postar.`}
 ];
 
 /* ---------- STORIES: o que postar em cada dia ---------- */
 const STORIES={
- "2026-11-17":[["Agora","Compartilhar o post de hoje (ISO 9001)","Saiu meu primeiro vídeo. Sua empresa é certificada ISO?","Enquete: Sim / Não"],["Depois da corrida","Print do relógio com km e tempo","Treino feito.",""]],
- "2026-11-18":[["Manhã","Foto do café com ovos","Bom dia. Hoje sai vídeo sobre a ISO 9001 nova.",""],["12h20","Compartilhar o vídeo de hoje nos stories","Saiu vídeo novo. Seu certificado tem prazo.","Enquete: “Sua empresa é certificada ISO?” Sim / Não"],["Noite","Clip de 5 s da academia ou da corrida","Você treina de manhã ou de noite?","Enquete: Manhã / Noite"]],
- "2026-11-19":[["Manhã","Foto do café","Bom dia. Hoje sai vídeo: como eu monto minha equipe de agentes de IA.",""],["12h20","Compartilhar o vídeo de hoje","Toda a documentação ISO conectada num mapa. Hoje mostro quem mantém isso.","Caixinha: “Que tarefa você queria que uma IA fizesse por você?”"],["Noite","Clip de 5 s da natação","Quinta é dia de natação.",""],["Noite","5 s do mapa do vídeo gravado hoje, com cabeçalho, rodapé, barra de endereço, favoritos e logo borrados (sem tela final, sem marcar a empresa)","Isso é o mapa que a minha equipe de agentes mantém conectado. Qual norma você quer ver virar agente?","Caixinha de perguntas em cima do mapa. Usar as respostas como pauta de stories e termômetro do interesse"]],
- "2026-11-20":[["Manhã","Foto do dia de folga","Feriado. Hoje conto de onde eu vim.",""],["12h20","Compartilhar o vídeo de hoje","De menor aprendiz a gestor de projetos.","Caixinha: “Qual foi o seu primeiro emprego?”"],["Noite","Clip da academia","Semana quase fechada.",""]],
- "2026-11-21":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["Tarde","Compartilhar o vídeo de hoje","A rotina real, sem filtro.",""],["Fim da tarde","Selfie ou foto do sábado","O que você faz pra desligar no fim de semana?","Caixinha de perguntas"]],
- "2026-11-22":[["Manhã","Clip de 5 s do cardio","Domingo: cardio e marmitas.",""],["Tarde","Foto das marmitas prontas","5 almoços prontos.","Enquete: “Você faz marmita?” Sim / Não"],["Noite","Foto do celular montado pra gravar","Gravando os vídeos da semana que vem.",""]],
- "2026-11-23":[["Manhã","Foto do café","Segunda. Qual é a primeira tarefa da sua semana?","Caixinha de perguntas"],["12h20","Compartilhar o vídeo de hoje","Trabalho de semanas, feito em dias. O segredo é organizar a IA como equipe.","Enquete: “Você usa IA como equipe ou só um chat?” Equipe / Só um chat"],["Tarde","Foto ou arte simples com a data 25 e 26/11 (sem logo de cliente)","Dia 25 e 26 tem o CONIPC, em Canoas: congresso de inovação em PPPs e Concessões, com mais de 70 palestrantes e painéis sobre novo marco legal e gestão contratual. Estarei lá. Vai estar? Me chama.","Caixinha: “Vai estar no CONIPC?”. Marcar @ibpppmunicipais (organizador)"],["Noite","Clip da academia","Treino feito. E você, já automatizou algo hoje?",""]],
- "2026-11-24":[["Manhã","Foto da mesa de trabalho, sem tela legível","Bom dia. Hoje o vídeo é sobre 5 erros de gestão de projetos.",""],["12h20","Compartilhar o vídeo de hoje","5 erros de gestão de projetos.","Enquete: “Qual desses erros você mais vê?” 1 / 3 / 5"],["Tarde","Foto da mochila ou do crachá pronto, sem nome de outros","Amanhã começa o CONIPC. Abertura às 9h, tarde com painel de gestão contratual e, às 17h, lançamento do IBPM Atlas. Estarei lá nos dois dias.","Contagem regressiva (“CONIPC amanhã”) + Caixinha: “Vai estar lá?”. Responder no direct quem disser que vai. Marcar @ibpppmunicipais"],["Noite","Print da corrida","Ritmo, não pressa.",""]],
- "2026-11-25":[["Manhã (ao vivo)","Vídeo curto da chegada ao Park Shopping Canoas (fachada ou entrada, sem rosto de terceiros)","Cheguei no CONIPC. Quem está por aqui, me chama no direct.","Localização: Canoas. Marcar @ibpppmunicipais (organizador)"],["12h20","Compartilhar o vídeo de hoje","A IA encontra. O humano decide.","Enquete: “Você confiaria na IA pra revisar documento?” Sim / Ainda não"],["Tarde (ao vivo)","Vídeo curto do painel ou do palco, de longe, sem rosto de terceiros e sem slide de cliente","Painel de hoje no CONIPC: o futuro das cidades na prática.","Marcar @ibpppmunicipais e usar #CONIPC2026"],["Noite","Compartilhar de novo o vídeo do agente (19/11)","Pra quem chegou agora: como eu monto minha equipe de agentes de IA.",""]],
- "2026-11-26":[["Manhã","Selfie no carro parado","Hoje eu conto do software que criei depois do expediente.",""],["12h20","Compartilhar o vídeo de hoje","Criei um software depois do CLT.","Caixinha: “Você tem um projeto paralelo?”"],["Tarde","Foto do seu crachá ou do corredor do evento, sem rosto de terceiros","CONIPC fechado. O que levei: [1 ideia que ficou]. Em breve conto num Reels.","Marcar @ibpppmunicipais. Enquete: “Quer um Reels do que vi no CONIPC?” Quero / Depois"],["Noite","Clip da natação","Quinta, natação.",""]],
- "2026-11-27":[["Manhã","Foto do tênis de corrida","Sexta. Tênis pronto pra correr hoje.",""],["12h20","Compartilhar o vídeo de hoje","Correr me ensinou sobre prazo.","Slider: “Quantos km você corre por semana?”"],["Noite","Print da corrida","Semana fechada: 5 vídeos postados.",""]],
- "2026-11-28":[["Meio-dia","Clip da natação","Sábado começa na piscina.",""],["Tarde","Compartilhar o vídeo com mais views da semana","Caso você tenha perdido.",""],["Fim da tarde","Selfie","Sobre o que você quer vídeo semana que vem?","Caixinha de perguntas"]],
- "2026-11-29":[["Manhã","Clip do cardio","Domingo: cardio e marmitas.",""],["12h20","Compartilhar o vídeo de hoje","Marmita é projeto.","Enquete: “Você planeja a semana no domingo?” Sim / Não"],["Noite","Bastidor da gravação","Gravando a próxima semana.",""]],
- "2026-11-30":[["Manhã","Foto do café","Segunda. Recomeço.",""],["Meio-dia","Compartilhar o vídeo fixado (sua história)","Se você chegou agora, começa por aqui.","Caixinha: “Qual vídeo você quer que eu aprofunde?”"],["Noite","Clip da academia","Duas semanas de vídeos. Obrigado por estar aqui.",""]]
+ "2026-12-16":[["Manhã","Foto do café","Bom dia. Hoje saiu vídeo novo: entrei no sistema de gestão da empresa.",""],["12h20","Compartilhar o vídeo de hoje (n:11)","Entrei oficialmente no sistema de gestão. O que você quer ver de ISO por dentro?","Caixinha: “O que você quer ver de ISO?”"],["Noite","Clip de 5 s da academia","Treino feito.",""]],
+ "2026-12-17":[["Manhã","Foto do café","Quinta. Hoje eu gravo sobre iluminação pública e PPP.",""],["Tarde","Selfie no carro parado (sem gravar nada de trabalho na tela)","Gravando o vídeo de amanhã. Pergunta: você sabia que a contribuição de iluminação pode pagar câmera?","Enquete: Sabia / Não sabia"],["Noite","Clip de 5 s da natação","Quinta, natação.",""]],
+ "2026-12-18":[["Manhã","Foto do café","Sexta. Hoje o assunto é iluminação pública e câmera.",""],["12h20","Compartilhar o vídeo de hoje (n:12)","Taxa de iluminação pagando câmera: como isso entra numa PPP que já existe?","Enquete: “Você já viu videomonitoramento em contrato de iluminação?” Sim / Não"],["Noite","Print do relógio da corrida, com km e tempo","Treino feito. Amanhã tem vídeo sobre corrida e prazo.",""]],
+ "2026-12-19":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["12h20","Compartilhar o vídeo de hoje (n:13)","Correr me ensinou sobre prazo.","Slider: “Quantos km você corre por semana?”"],["Fim da tarde","Selfie ou foto do sábado","O que você faz pra desligar no fim de semana?","Caixinha de perguntas"]],
+ "2026-12-20":[["Manhã","Clip de 5 s do cardio","Domingo: cardio, marmitas e gravação da semana.",""],["Tarde","Foto das marmitas prontas e clips do preparo (também servem de b-roll do n:16)","Cinco almoços prontos.","Enquete: “Você faz marmita?” Sim / Não"],["Noite","Foto do celular montado pra gravar","Gravando os vídeos da semana que vem.",""]],
+ "2026-12-21":[["Manhã","Foto do café","Segunda. Qual é a primeira tarefa da sua semana?","Caixinha de perguntas"],["Tarde","Clip da academia","Bastidor da semana.",""],["Noite","Print da tela de um agente sem dado (prepara o vídeo de amanhã)","Amanhã eu mostro o que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “Você usa IA no trabalho?” Uso / Ainda não"]],
+ "2026-12-22":[["Manhã","Foto da mesa, sem tela legível","Bom dia. Hoje o vídeo é sobre IA no trabalho de gestão.",""],["12h20","Compartilhar o vídeo de hoje (n:14)","O que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “A IA deve decidir sozinha?” Não / Depende"],["Noite","Clip da academia","Treino feito.",""]],
+ "2026-12-23":[["Manhã","Foto do café","Quarta. Hoje o vídeo é sobre PPP de iluminação e aditivo.",""],["12h20","Compartilhar o vídeo de hoje (n:15)","Aditivo com muita coisa nova de uma vez: arroz e feijão primeiro.","Caixinha: “Qual dúvida você tem sobre PPP de iluminação?”"],["Noite","Clip de 5 s da natação ou da corrida (opcional)","Última semana antes do Natal.",""]],
+ "2026-12-24":[["Tarde","Foto pessoal, sem tela de trabalho","Feliz Natal. Obrigado por acompanhar até aqui.",""]],
+ "2026-12-26":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["12h20","Compartilhar o vídeo de hoje (n:16)","Todo domingo eu entrego um projeto de cinco almoços.","Enquete: “Você planeja a semana no domingo?” Sim / Não"],["Fim da tarde","Selfie ou foto do dia","Pós-Natal: o que você faz pra voltar à rotina?","Caixinha de perguntas"]],
+ "2026-12-27":[["Manhã","Clip de 5 s do cardio","Domingo: cardio e marmitas. Amanhã sai a ISO 9001:2026.",""],["12h20","Compartilhar o vídeo de hoje (n:18)","Do poste à cidade inteligente.","Caixinha: “O que você quer ver em 2027?”"],["Tarde","Foto das marmitas e clips do preparo","Marmita da semana pronta.",""],["Noite","Foto do dia","Balanço do ano: o que eu aprendi em 2026 e o que vem em 2027.",""]],
+ "2026-12-28":[["Manhã","Foto do café","Dia de reunião do sistema de gestão e de ISO 9001:2026 no ar.",""],["12h20","Compartilhar o vídeo de hoje (n:17)","ISO 9001:2026: o checklist prático até a auditoria.","Enquete: “Sua empresa já combinou a transição com o certificador?” Sim / Não"],["Fim do dia","Foto da mesa ou do caderno, sem dado legível","Checklist no ar. O primeiro passo é falar com o certificador.","Caixinha: “Qual dúvida você tem sobre a transição da ISO 9001?”"]],
 };
 
 /* ---------- O que filmar para usar depois (não postar) ---------- */
 const BROLL={
- "2026-11-18":["Tela do agente de ISO rodando, 10 s (apoio do vídeo #2)","Clips de 2 s para o #4: café, carro, tela, marmita, academia, corrida"],
- "2026-11-19":["Clips de 2 s para o #4 (os que faltarem)"],
- "2026-11-20":["Clips de 2 s para o #4 em casa/feriado (sem tela de trabalho)"],
- "2026-11-25":["CONIPC 1 · Chegada: fachada e entrada, 5 s","CONIPC 2 · Ambiente: corredor e estandes, 5 s, sem rosto de terceiros","CONIPC 3 · Painel de longe, 10 s, sem slide de cliente","CONIPC 4 · Você falando 15 s com um aprendizado do dia","CONIPC 5 · Conversa ou networking, de costas ou só mãos/crachá","CONIPC 6 · Encerramento: sua frase final do dia, 5 s"],
- "2026-11-26":["CONIPC 1 · Chegada do dia 2, 5 s","CONIPC 2 · Painel PPP 5.0 ou outro, de longe, 10 s","CONIPC 3 · Você falando 15 s com o aprendizado do dia 2","CONIPC 4 · Conversa ou networking, sem rosto de terceiros","CONIPC 5 · Encerramento: o que você leva do congresso, 10 s"],
- "2026-11-22":["Filmar o preparo das marmitas (é a imagem do #10)","Tela de uma automação real, antes e depois (apoio do #5)"]
+ "2026-12-16":["Foto do crachá ou da mesa, sem dado nem tela legível (apoio do n:11)","Print de uma pasta genérica de documentos, sem nome de cliente (apoio do n:11)","Clip de 5 s digitando no teclado (apoio do n:11)"],
+ "2026-12-17":["B-roll de poste e câmera urbana, 10 s, sem placa de cidade (apoio do n:12 e do n:18)"],
+ "2026-12-18":["Clip do relógio com os km logo após a corrida (apoio do n:13)"],
+ "2026-12-19":["Clip de 5 s da natação (apoio do n:13)"],
+ "2026-12-20":["Preparo das marmitas: lista de compras, corte, cozimento, porcionamento, geladeira, 2 s cada (n:16)","Tela de um agente rodando, sem dado de cliente, 10 s (apoio do n:14)"],
+ "2026-12-23":["Rua à noite com postes acesos, 10 s (apoio do n:18)"],
+ "2026-12-26":["Print da página da norma ISO, sem trecho extenso (apoio do n:17)"],
+ "2026-12-27":["Clips da marmita e do balanço do ano (stories)"]
 };
 const EXTRAS=[
- {d:"2026-11-17",id:"t-ler",txt:"Copiar os textos do #1, #2 e #3 pro teleprompter"},
- {d:"2026-11-18",id:"t-insights-01",txt:"Print do Insights do post 01 (tempo médio + % que pulou) e mandar pro Claude"},
- {d:"2026-11-18",id:"t-russell",txt:"Confirmar a política de redes sociais da Russell (vídeos de trabalho)"},
- {d:"2026-11-20",id:"t-feriado",txt:"Feriado: gravar #6 (e #8 se liberado) em casa"},
- {d:"2026-11-20",id:"t-fixar-r3",txt:"Fixar o vídeo #3 no topo do perfil"},
- {d:"2026-11-21",id:"t-montar-r4",txt:"Montar o #4 com os clips da semana (edição do Instagram)"},
- {d:"2026-11-19",id:"t-preencher",txt:"Mandar pro Claude os dados do #5 e do #7 (colchetes) e a lista dos 9 agentes"},
- {d:"2026-11-22",id:"t-mapa-r2",txt:"Mapa de 7 s: pode usar como imagem de apoio no #2 (posta 23/11) e nos stories. Conferir só que não tenha nome de cliente nem de PPP específica (borrar se tiver). Pode dizer que os agentes foram usados no SGI da Russell. No #2, “mais nove agentes” só como contagem"},
- {d:"2026-11-19",id:"t-editar-r5",txt:"HOJE: editar o #5 (vídeo narrado) a partir do vídeo gravado em 19/11 (midia/processado): cortar 0-14 s + 22-43 s, borrar itens da lista (ver nota do #5), gravar narração, ativar a legenda automática do Instagram e postar às 12h20 (ou à noite)"},
- {d:"2026-11-22",id:"t-conipc-arroba",txt:"CONIPC: usar @ibpppmunicipais (IBPM, organizador) nos stories de 23 a 26/11 e #CONIPC2026; trocar só se o evento divulgar outra hashtag oficial"},
- {d:"2026-11-28",id:"t-conipc-montar",txt:"Montar o Reels pós-CONIPC com os takes de 25 e 26/11: gancho (“O que eu levei de 2 dias de congresso de PPPs”) + 3 aprendizados em tela, 20 a 30 s"},
- {d:"2026-11-30",id:"t-conipc-reels",txt:"Postar o Reels pós-CONIPC às 12h20 (dia sem vídeo novo no plano). Marcar @ibpppmunicipais na legenda e usar #CONIPC2026. Legenda com os 3 aprendizados e pergunta “qual você quer que eu aprofunde?”"},
- {d:"2026-11-30",id:"t-revisao",txt:"Mandar pro Claude os prints de Insights dos vídeos das duas semanas"}
+ {d:"2026-12-16",id:"t-d12-gravar-n11",txt:"Ontem à noite: gravar o n:11. Hoje postar às 12h15 e compartilhar nos stories às 12h20"},
+ {d:"2026-12-16",id:"t-d12-drive",txt:"Indicar as imagens do Google Drive (quando o conector estiver ligado) para trocar os tipos de b-roll indicados no painel pelas imagens reais"},
+ {d:"2026-12-17",id:"t-d12-ec132",txt:"Antes de gravar o n:12: conferir o texto literal da EC 132/2023 (art. 149-A da CF) em planalto.gov.br/ccivil_03/Constituicao/Emendas/Emc/emc132.htm e ajustar a frase se divergir"},
+ {d:"2026-12-17",id:"t-d12-gravar-n12",txt:"Gravar o n:12 no carro parado (com a EC 132 conferida)"},
+ {d:"2026-12-18",id:"t-d12-gravar-n13",txt:"Gravar o n:13 logo depois da corrida"},
+ {d:"2026-12-20",id:"t-d12-lote1",txt:"Domingo, lote de 1 hora: gravar n:14, n:15, n:18 e n:16 (b-roll da marmita). Refilmar se precisar"},
+ {d:"2026-12-22",id:"t-d12-insights1",txt:"Mandar pro Claude os prints de insights dos Reels da semana 1 (n:11 a n:14). Meta: 2 de 4 passarem de 399 views em 7 dias"},
+ {d:"2026-12-23",id:"t-d12-voz-n16",txt:"Gravar a voz do n:16 no carro parado e passar o n:15 pelo social-media (sigilo)"},
+ {d:"2026-12-23",id:"t-d12-prazo",txt:"Confirmar com o certificador o prazo de transição da ISO 9001:2026 (30/09/2029?) e a data limite de certificação na versão nova, antes de gravar o n:17"},
+ {d:"2026-12-26",id:"t-d12-lote2",txt:"Sábado 26: gravar o n:17 (ISO 9001:2026), que sai dia 28 sem tempo de gravar (reunião do SGI); domingo 27 sobra de margem pra regravar"},
+ {d:"2026-12-28",id:"t-d12-insights2",txt:"Mandar pro Claude os prints de insights dos Reels n:15 a n:18 (revisão rápida; n:17 posta hoje) (comparar duração: 30 s x 45 s x 60 s)"}
 ];
 const GANCHOS=[
  ["Contrário","Excel não é o problema da sua empresa. É o que vem antes."],["Contrário","IA não vai roubar seu emprego. Quem usa IA, talvez."],
@@ -249,7 +411,8 @@ const GANCHOS=[
  ["Confissão","Preciso confessar uma coisa que aconteceu no trabalho essa semana."],["Confissão","Criei um software à noite, depois do CLT. Olha o que aconteceu."],
  ["Dor","Se você ainda copia dado de PDF pra planilha, assiste isso."],["Dor","Seu chefe pede o mesmo relatório toda segunda? Automatiza assim."],
  ["Curiosidade","Pedi pra IA fazer meu trabalho de uma semana. Deu nisso."],["Curiosidade","Ninguém te conta isso sobre virar gestor."],
- ["Antes e depois","Esse era meu relatório. Esse é o de hoje."],["Identificação","Posso te desanimar? Certificado não te promove."]
+ ["Antes e depois","Esse era meu relatório. Esse é o de hoje."],["Identificação","Posso te desanimar? Certificado não te promove."],
+ ["Consequência","Uma emenda constitucional já permite pagar câmera com a contribuição de iluminação."],["Consequência","ISO 9001:2026: o checklist para chegar pronto na auditoria."]
 ];
 const FINAIS=[["Pra ganhar seguidor","Me segue que amanhã eu mostro a parte 2."],["Pra salvarem","Salva pra usar na próxima segunda."],["Pra compartilharem","Manda pra aquele colega que ainda faz isso na mão."],["Pra seguirem a série","Me segue que nos próximos vídeos eu mostro cada agente por dentro."],["Pra aplicar no caso deles","Me chama no direct que eu te ajudo a aplicar isso no seu caso."]];
 const REGRAS=["Texto da tela aparece no 1º segundo","Celular na mão, fora do escritório","Teleprompter perto da lente, pra não parecer leitura","Blusa escura, lugar claro, vertical 9:16","Termina com uma frase só (a do quadro “Falar no final”)","Legenda: copiar do painel, sem hashtag","Nenhum nome de cliente, contrato ou documento real na tela","Stories: no máximo 4 por dia, um com figurinha","Responder todos os comentários na 1ª hora"];
@@ -266,4 +429,4 @@ const NOTICIAS=[
  {data:"2026-12-02",titulo:"OpenAI libera o agente Dots para o ChatGPT Plus (US$ 20) no mundo, com painel de atividade para acompanhar e parar tarefas",fonte:"TechCrunch",link:"https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",resumo:"O agente roda em computador virtual próprio, lembra preferências de conversas anteriores, integra com mais de 10 mil apps e monitora páginas e contas; liberação gradual.",angulo:"Story: teste simples de PMO, pedir ao agente para monitorar uma página pública de normas ou editais e resumir mudanças toda semana, mostrando o painel de atividade e o que conferir antes de confiar."}
 ];
 
-const START="2026-11-17", END="2026-11-30";
+const START="2026-12-16", END="2026-12-28";

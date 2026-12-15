@@ -138,7 +138,7 @@ details[open]>summary .chev{transform:rotate(-135deg);margin:4px 4px 0}
   <section id="v-regras" hidden></section>
 </div>
 
-<script src="painel-dados.js?v=23915514b9"></script>
+<script src="painel-dados.js?v=2827489f88"></script>
 <script>
 const DIAS=["dom","seg","ter","qua","qui","sex","sáb"];
 const DIAS_LONGOS=["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
@@ -241,7 +241,7 @@ function renderSemana(){
   for(let x=pd(START);fmt(x)<=END;x.setDate(x.getDate()+1)){
     const s=fmt(x),w=x.getDay();
     const p=REELS.find(r=>r.postar===s), g=REELS.filter(r=>r.gravar===s&&r.postar!==s);
-    let txt=p?`<span class="hookline">#${p.n} ${esc(p.tela)}</span>`:`<span class="sub">${s===START?"Gravar os vídeos #1, #2 e #3":w===0?"Sem vídeo · gravar a semana":s===END?"Revisão das métricas":"Sem vídeo"}</span>`;
+    let txt=p?`<span class="hookline">#${p.n} ${esc(p.tela)}</span>`:`<span class="sub">${s===START?"Dia de vídeo":w===0?"Sem vídeo · gravar a semana":s===END?"Revisão das métricas":"Sem vídeo"}</span>`;
     if(g.length&&p)txt+=`<div class="sub">Gravar: ${g.map(r=>"#"+r.n).join(", ")}</div>`;
     else if(g.length&&s!==START)txt+=`<div class="sub">${g.map(r=>"#"+r.n).join(", ")}</div>`;
     const ns=(STORIES[s]||[]).length;

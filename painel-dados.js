@@ -201,22 +201,30 @@ Gestão de projetos também serve pra marmita.
 Salva pra montar a sua no próximo domingo.`},
 
  {n:11,pilar:"Carreira · bastidor SGI",gravar:"2026-12-15",postar:"2026-12-16",onde:"Casa, terça à noite, rosto. Imagens de apoio: foto do crachá ou da mesa sem dado, print de pasta genérica, clip de 5 s digitando",
-  tela:"Essa semana entrei oficialmente no sistema de gestão da empresa.",
-  texto:`Essa semana entrei oficialmente no sistema de gestão da empresa.
+  tela:"Você sabe pra que serve um SGI?",
+  texto:`Você sabe pra que serve um SGI?
 
-Sistema de gestão é o conjunto de regras que faz a empresa entregar do mesmo jeito toda vez. Processo, documento, indicador e auditoria.
+SGI é sistema de gestão integrado. Um só sistema para cuidar de qualidade, segurança da informação, meio ambiente e outras normas ao mesmo tempo.
 
-Eu já convivia com isso nos projetos. Agora eu faço parte do time que cuida dele.
+Na prática, ele faz quatro coisas.
 
-O que eu quero te mostrar é o que quase ninguém vê. Como a norma vira rotina. Quem aprova um documento. Como um problema vira ação. E como a auditoria encontra o que ficou só no papel.
+Padroniza o processo: todo mundo faz do mesmo jeito.
+Mapeia o risco: o problema é previsto antes de acontecer.
+Melhora sempre: erro vira ação, e ação vira regra nova.
+E junta tudo numa auditoria só, em vez de uma para cada norma.
 
-Vou contar isso aos poucos, sem expor dado de ninguém.`,
-  final:"Me segue que nos próximos vídeos eu mostro o sistema de gestão por dentro.",
-  legenda:`Essa semana entrei oficialmente no sistema de gestão da empresa.
-Sistema de gestão é o que faz a empresa entregar do mesmo jeito toda vez.
-Nos próximos vídeos eu mostro como a norma vira rotina, sem expor dado de ninguém.
-Me segue pra acompanhar por dentro.`,
-  nota:"Sem dado interno, sem nome de cliente e sem tela com documento real. Gravar hoje à noite (15/12) para postar amanhã às 12h15."},
+Exemplo do dia a dia. Um cliente reclama de um atraso. Sem SGI, alguém apaga o incêndio e o erro volta no mês seguinte. Com SGI, a causa é registrada, alguém vira responsável e o processo muda.
+
+Certificado na parede não é isso. É a empresa aprender com o próprio erro.
+
+Eu convivia com isso nos projetos, e agora passei a fazer parte do time que cuida do SGI aqui.`,
+  final:"Me segue que nos próximos vídeos eu explico cada parte de um SGI.",
+  legenda:`Você sabe pra que serve um SGI?
+Sistema de gestão integrado é um só sistema para várias normas: processo padronizado, risco mapeado e melhoria contínua.
+O ganho é uma auditoria só, e o erro que vira regra em vez de voltar no mês seguinte.
+Certificado na parede não é o objetivo.
+Me segue que eu explico cada parte nos próximos vídeos.`,
+  nota:"Conteúdo genérico, sem dado interno nem cliente. Fala de SGI de forma geral; a última frase sobre ele fazer parte do time é a única menção pessoal. Conferir se ele quer manter 'aqui' ou dizer só 'passei a fazer parte do time'."},
 
  {n:12,pilar:"Iluminação pública + PPP",gravar:"2026-12-17",postar:"2026-12-18",onde:"Carro parado, rosto. Imagens de apoio: slide com a referência ao art. 149-A da Constituição (só depois de conferir o texto), b-roll genérico de poste e câmera urbana (banco ou foto própria, sem placa de cidade)",
   tela:"Uma emenda constitucional já permite pagar câmera com a contribuição de iluminação.",
@@ -442,7 +450,7 @@ Me segue que eu mostro como a gestão de projetos aparece fora do escritório ta
 /* ---------- STORIES: o que postar em cada dia ---------- */
 const STORIES={
  "2026-12-15":[["Tarde","Foto dele dando aula no Projeto Pescar (menores de costas ou desfocados, sem nome de escola)","Hoje no feed: meu voluntariado no Projeto Pescar. Conversei com jovens sobre gestão de projetos, do sonho ao primeiro passo.",""],["Tarde","Print do slide de resultados do Viva HUB Pescar 2026 (244 participações, 2.240 jovens), sem rostos","Viva HUB Pescar 2026: 244 participações. Os professores estimam alcance de 2.240 jovens. Fonte: Fundação Projeto Pescar.","Enquete: “Você já foi voluntário?” Já fui / Quero ser"],["Noite","Card de texto ou foto simples","Obrigado à Fundação Projeto Pescar [@ a confirmar] pela parceria neste ano.","Marcar o @ da Fundação"]],
- "2026-12-16":[["Manhã","Foto do café","Bom dia. Hoje saiu vídeo novo: entrei no sistema de gestão da empresa.",""],["12h20","Compartilhar o vídeo de hoje (n:11)","Entrei oficialmente no sistema de gestão. O que você quer ver de ISO por dentro?","Caixinha: “O que você quer ver de ISO?”"],["Noite","Clip de 5 s da academia","Treino feito.",""]],
+ "2026-12-16":[["Manhã","Foto do café","Bom dia. Hoje tem vídeo: pra que serve um SGI?",""],["12h20","Compartilhar o vídeo de hoje (n:11)","Pra que serve um SGI? Vídeo novo no feed. Sua empresa tem SGI?","Enquete: Sua empresa tem SGI? Sim / Não / Não sei"],["Noite","Clip de 5 s da academia","Treino feito.",""]],
  "2026-12-17":[["Manhã","Foto do café","Quinta. Hoje eu gravo sobre iluminação pública e PPP.",""],["Tarde","Selfie no carro parado (sem gravar nada de trabalho na tela)","Gravando o vídeo de amanhã. Pergunta: você sabia que a contribuição de iluminação pode pagar câmera?","Enquete: Sabia / Não sabia"],["Noite","Clip de 5 s da natação","Quinta, natação.",""],["Tarde","Print da manchete da DQS Brasil (fonte visível), sem cortar o link","Notícia: certificados ISO 9001:2015 devem valer até 30/09/2029 (previsão, sujeita à confirmação). Fonte: DQS Brasil. Minha leitura: prazo longo não é desculpa pra deixar pra depois.","Enquete: “Sua empresa já fez gap analysis?” Sim / Ainda não"]],
  "2026-12-18":[["Manhã","Foto do café","Sexta. Hoje o assunto é iluminação pública e câmera.",""],["12h20","Compartilhar o vídeo de hoje (n:12)","Taxa de iluminação pagando câmera: como isso entra numa PPP que já existe?","Enquete: “Você já viu videomonitoramento em contrato de iluminação?” Sim / Não"],["Noite","Print do relógio da corrida, com km e tempo","Treino feito. Amanhã tem vídeo sobre corrida e prazo.",""]],
  "2026-12-19":[["Meio-dia","Clip de 5 s da natação","Sábado começa na piscina.",""],["12h20","Compartilhar o vídeo de hoje (n:13)","Correr me ensinou sobre prazo.","Slider: “Quantos km você corre por semana?”"],["Fim da tarde","Selfie ou foto do sábado","O que você faz pra desligar no fim de semana?","Caixinha de perguntas"],["Noite","Card de texto com a fonte (ABCIP, Panorama 2025)","Notícia: contratos de concessão de iluminação pública foram de 17 em 2019 para 146 em 2025, segundo a ABCIP (Panorama 2025). Fonte: Jovem Pan. Minha leitura: o setor cresceu rápido, e quem entende o contrato vai ter trabalho.","Enquete: “Sua cidade já tem PPP de iluminação?” Sim / Não sei"]],

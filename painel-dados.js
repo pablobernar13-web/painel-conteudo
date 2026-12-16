@@ -248,26 +248,24 @@ Me segue que eu continuo essa série.`,
   nota:`CONFERIR ANTES DE GRAVAR: texto literal da EC 132/2023 (art. 149-A da CF) em planalto.gov.br/ccivil_03/Constituicao/Emendas/Emc/emc132.htm. Hoje só temos fonte secundária; se o texto divergir, ajustar a frase ou cortar. Sigilo: não citar município, concessionária, pessoa, tribunal, cláusula numerada nem valor; falar como tendência do setor. Passar pelo social-media antes de postar.`},
 
  {n:13,pilar:"Reflexão",gravar:"2026-12-18",postar:"2026-12-19",onde:"Logo depois da corrida, ainda na rua, rosto. Imagens de apoio: clip do relógio com os km, clip de natação (sábado)",
-  tela:"Correr me ensinou mais sobre prazo do que o MBA.",
-  texto:`Correr me ensinou mais sobre prazo do que o MBA.
+  tela:"Ontem larguei forte demais na corrida e paguei no km [X].",
+  texto:`Ontem larguei forte demais na corrida e paguei no km [X].
 
-Projeto atrasa do mesmo jeito que corredor quebra: saiu forte demais e o gás acabou antes do fim.
+Eram [X] km. Os primeiros eu fiz em [X] min por km, um ritmo que eu não aguentava. Na segunda metade já estava em [X].
 
-Dá para evitar com uma conta simples. Pegue o prazo total e divida em marcos. Projeto de 12 semanas, por exemplo. Um marco a cada duas.
+Eu sei que tem que largar mais devagar. Só que na largada a perna está fresca e a cabeça acha que dá.
 
-Em cada marco, compare duas porcentagens: quanto do tempo já passou e quanto do trabalho já está pronto. Passou 50% do tempo e só 30% está pronto? Você está atrasado, e ainda dá para ajustar escopo ou equipe.
+Projeto tem a mesma armadilha. Começa empolgado e o prazo só aperta lá no fim.
 
-Descobrir isso na semana 11 é tarde. Na semana 4 é barato.
+Por isso eu olho o relógio no meio do caminho: na corrida, o ritmo. No projeto, quanto do prazo já passou e quanto do trabalho já está pronto.
 
-Eu faço isso nos projetos e na rua: defino o ritmo antes de largar e confiro no caminho.
-
-Prazo é ritmo repetido, não esforço heroico.`,
-  final:"Me segue que eu mostro como eu monto esses marcos em um projeto de verdade.",
-  legenda:`Correr me ensinou mais sobre prazo do que o MBA.
-Como conferir o ritmo de um projeto: divida o prazo em marcos e compare % do tempo com % do trabalho pronto.
-Atraso descoberto cedo é barato. Descoberto no fim, não tem ajuste.
-Me segue que eu mostro como eu monto isso.`,
-  nota:"Se quiser, cite o seu km ou tempo real da corrida de hoje como prova, em uma frase: [km/tempo]. O exemplo 12 semanas e 50%/30% é ilustrativo, não é número de projeto real."},
+Terminei em [X] minutos. Na próxima, largo mais devagar.`,
+  final:"Me segue que eu continuo mostrando a rotina e onde ela cruza com projeto.",
+  legenda:`Ontem larguei forte demais na corrida e paguei no km [X].
+[X] km em [X] min. A segunda metade foi bem mais lenta que a primeira.
+Projeto atrasa do mesmo jeito: começa empolgado e o prazo aperta no fim. Olhar o relógio no meio do caminho ajuda nos dois.
+Me segue que eu continuo mostrando a rotina por aqui.`,
+  nota:"Preencher os [X] com os dados reais do relógio de ontem (km, ritmo, tempo, km em que cansou) e ajustar se a corrida foi diferente: o post só funciona se for verdadeiro. A premissa só vale se a corrida foi assim; senão, trocar o gancho. A ligação com projeto é uma só, curta, de propósito."},
 
  {n:14,pilar:"IA no trabalho",gravar:"2026-12-20",postar:"2026-12-22",onde:"Casa, rosto (gravar no lote de domingo). Imagem de apoio: tela de um agente rodando, SEM dado de cliente (demo curta, a única de IA da semana)",
   tela:"O que a IA faz no meu trabalho de gestão e o que ela nunca vai fazer.",
@@ -308,24 +306,24 @@ Vá por partes. Me segue que eu continuo essa série.`,
   nota:`CONFERIR: o caso dos mais de dez escopos vem de conversa de trabalho; no vídeo está como tendência ("costuma"). Se tiver fonte pública, citar na legenda; se não, manter só assim. Valores de comparação de custo ficam em [colchete]: não falar número real. Sigilo: sem município, concessionária, pessoa, tribunal, cláusula numerada ou papel seu. Passar pelo social-media antes de postar.`},
 
  {n:16,pilar:"Rotina + gestão",gravar:"2026-12-20",postar:"2026-12-26",onde:"Filmar o preparo das marmitas no domingo 20 (sem fala) e gravar a voz no carro parado em 23/12. Imagens: clips de preparo e da lista de compras (escopo, prazo, entrega)",
-  tela:"Todo domingo eu entrego um projeto de cinco almoços.",
-  texto:`Todo domingo eu entrego um projeto de cinco almoços.
+  tela:"Domingo: [X] horas, [5] almoços e uma lista de compras.",
+  texto:`Domingo: [X] horas, [5] almoços e uma lista de compras.
 
-E ele mostra os três pontos que definem qualquer projeto.
+Eu vou ao mercado com a lista pronta. O que não está nela, não entra no carrinho.
 
-Escopo: o que entra e o que fica de fora. Na marmita é a lista de compras. O que não está na lista não entra no carrinho. Em projeto, escopo sem limite é o começo do atraso.
+Chego em casa, cozinho tudo de uma vez, porciono e guardo. Em [X] horas está resolvido.
 
-Prazo: quando acaba. Na marmita é o domingo, em cerca de [X] horas, tudo cozido e na geladeira.
+Na [quarta-feira] eu abro o pote e descubro se deu certo. Se faltou tempero, anoto e acerto no domingo seguinte.
 
-Entrega: onde descobre se deu certo. Na marmita é quarta-feira, quando eu abro o pote. Se faltou tempero, anoto e ajusto no domingo seguinte. Em projeto, isso se chama lição aprendida, e só vale se mudar o próximo ciclo.
+Um dia percebi que é um projeto pequeno: escopo na lista, prazo no domingo, entrega na [quarta].
 
-Teste com qualquer tarefa sua: o que entra, até quando, como eu sei que deu certo.`,
-  final:"Me segue que eu mostro como eu uso essas três perguntas em projeto de verdade.",
-  legenda:`Todo domingo eu entrego um projeto de cinco almoços.
-Qualquer projeto se define em três perguntas: o que entra (escopo), até quando (prazo) e como eu sei que deu certo (entrega).
-Na marmita: lista de compras, domingo, pote aberto na quarta.
-Me segue que eu mostro isso em projeto de verdade.`,
-  nota:"Preencher [X] com o tempo real que a marmita leva. Gancho diferente do #10 (que já usa Planejo marmita igual planejo projeto) para não repetir. Pode usar o #10 como referência de estilo."},
+Mas a graça mesmo é chegar na segunda com o almoço da semana já resolvido.`,
+  final:"Me segue que eu mostro mais da rotina por trás do trabalho.",
+  legenda:`Domingo: [X] horas, [5] almoços e uma lista de compras.
+Lista antes do mercado, tudo cozido de uma vez, pote aberto na [quarta].
+É um projeto pequeno: escopo na lista, prazo no domingo, entrega na [quarta].
+Me segue que eu mostro mais da rotina por aqui.`,
+  nota:"Preencher [X] com o tempo real que a marmita leva e conferir que a rotina descrita (lista, cozinhar tudo de uma vez, abrir o pote na quarta) é a real; ajustar se for diferente. Gancho diferente do #10 para não repetir. Leve de propósito: a ligação com projeto é uma frase só."},
 
  {n:17,pilar:"ISO · data fixa",gravar:"2026-12-26",postar:"2026-12-28",onde:"Casa, rosto (sábado 26, pronto antes do dia 28 (dia da reunião do SGI, sem tempo pra gravar)). Imagens de apoio: slides do checklist de transição (uma etapa por slide), print da página da norma sem trecho extenso, calendário com o prazo [30/09/2029, confirmar com o certificador]",
   tela:"ISO 9001:2026: o checklist para chegar pronto na auditoria.",
@@ -416,61 +414,59 @@ Me segue que eu continuo mostrando o que muda nas PPPs de iluminação.`,
   nota:`Tendência do setor, sem município, concessionária, pessoa, tribunal, cláusula, valor ou papel seu. Sem citar a emenda constitucional neste post. Combina com o Reel n:18 de 27/12.`},
 
  {n:22,pilar:"Post imagem: Natal (leve)",gravar:"2026-12-24",postar:"2026-12-24",onde:"FOTO: algo simples do seu dia, por exemplo café na mesa, caneca com luz da janela ou foto sua de costas. Sem tela de trabalho, sem terceiros",
-  tela:"Balanço do ano em 3 perguntas de gestão.",
-  texto:`Montagem (1 imagem): foto com leve escurecida, texto branco, fonte sem serifa, alinhado à esquerda.
+  tela:"Comecei este perfil do zero em novembro. Hoje são [conferir nº].",
+  texto:`Montagem (1 imagem): foto levemente escurecida, texto branco, fonte sem serifa, alinhado à esquerda.
 
-Linha 1 (grande): Balanço do ano em 3 perguntas.
-Linha 2 (pequena): 1. O que eu entreguei? 2. O que travou, e por quê? 3. O que eu paro, mantenho ou começo em 2027?`,
+Linha 1 (grande): Comecei este perfil do zero em novembro. Hoje são [conferir nº].
+Linha 2 (pequena): Feliz Natal.`,
   final:"Me segue que em 2027 eu mostro mais de IA, ISO e PPP na prática.",
-  legenda:`Balanço do ano em 3 perguntas de gestão.
-1. O que eu entreguei? Liste fatos, não sensações.
-2. O que travou e por quê? A causa, não o culpado.
-3. O que eu paro, mantenho ou começo em 2027? Uma coisa de cada.
-Leva 15 minutos. Feliz Natal.
+  legenda:`Comecei este perfil do zero em novembro. Hoje são [conferir nº] seguidores.
+O que eu aprendi até aqui: [uma coisa real, por exemplo: gravar em lote poupa a semana].
+Em 2027 vem mais IA, ISO e PPP na prática, do jeito que eu faço.
+Feliz Natal.
 Me segue que em 2027 eu mostro mais de IA, ISO e PPP na prática.`,
-  nota:`Dia leve de Natal. Conteúdo útil e curto: postar o que der, sem pressão.`},
+  nota:`Dia leve de Natal, post pessoal. Conferir o número de seguidores no dia e preencher o aprendizado real antes de postar (o trecho entre colchetes na legenda). Postar o que der, sem pressão.`},
 
  {n:23,pilar:"Post imagem: voluntariado Projeto Pescar",gravar:"2026-12-15",postar:"2026-12-15",onde:"FOTO: você dando aula no Projeto Pescar (a do encontro Missão Possível). Enquadramento: você em primeiro plano, de frente ou de lado, com quadro ou slide ao fundo. Alunos menores só de costas ou fora de foco; se der para identificar o rosto de algum, cortar ou desfocar antes de postar. Sem nome de escola visível. Vertical 4:5",
-  tela:"Como transformar um sonho em plano: o método que usei com jovens.",
+  tela:"Do sonho ao primeiro passo.",
   texto:`Tela 1 (a foto): foto ocupando a tela toda, leve escurecida. Texto branco, sem serifa, terço inferior.
-Linha 1 (grande): Como transformar um sonho em plano: o método que usei com jovens.
-Linha 2 (pequena): 3 perguntas: What, So what, Now what.
+Linha 1 (grande): Do sonho ao primeiro passo.
+Linha 2 (pequena): Voluntário no Projeto Pescar, encontro Missão Possível.
 
 Tela 2 (fundo liso escuro, texto branco):
-Sonho vira plano com 3 perguntas.
-1. What? O que eu quero, em uma frase concreta.
-2. So what? Consigo? O que já tenho, o que falta e o que leva mais tempo.
-3. Now what? O que eu faço hoje, em até 30 minutos.
+Neste ano fui voluntário no Projeto Pescar e dei aula no encontro Missão Possível.
+[Uma cena real: o que um jovem perguntou ou disse que ficou com você.]
+Obrigado à Fundação [@ a confirmar] pela confiança e aos jovens pela atenção.
 
 Tela 3 (fundo liso escuro, texto branco):
-Exemplo ilustrativo (não é caso real): Quero trabalhar com dados.
-What: ser analista de dados.
-So what: já sei o básico de planilha; falta SQL e um projeto para mostrar. Planilha dá para melhorar agora; SQL leva meses.
-Now what: hoje, abrir uma planilha com dados públicos e montar um painel simples.
-Fui voluntário no Projeto Pescar. Dado da Fundação: o Viva HUB Pescar 2026 teve 244 participações; os professores estimam alcance de 2.240 jovens.`,
+O que levei para a conversa: 3 perguntas para sair do sonho. [confirmar que foi este o método da aula]
+What? O que eu quero, em uma frase.
+So what? O que eu tenho e o que falta.
+Now what? O que eu faço hoje, em até 30 minutos.
+Dado da Fundação: o Viva HUB Pescar 2026 teve 244 participações; os professores estimam alcance de 2.240 jovens.`,
   final:"Me segue que eu mostro como a gestão de projetos aparece fora do escritório também.",
-  legenda:`Como transformar um sonho em plano.
-Três perguntas: What (o que eu quero, em uma frase), So what (consigo? o que tenho, o que falta, o que leva tempo) e Now what (o que eu faço hoje, em até 30 minutos).
-Sonho sem a terceira pergunta continua sendo sonho. O primeiro passo precisa caber no dia de hoje.
-Usei esse método como voluntário no Projeto Pescar, no encontro Missão Possível. O Viva HUB Pescar 2026 somou 244 participações (199 jovens e 45 professores), com alcance estimado de 2.240 jovens. Obrigado, [@ a confirmar], pela parceria.
+  legenda:`Do sonho ao primeiro passo.
+Fui voluntário no Projeto Pescar e dei aula no encontro Missão Possível. [Uma frase sobre o que ficou da experiência.]
+O método que levei cabe em 3 perguntas: What (o que eu quero), So what (o que tenho e o que falta) e Now what (o que faço hoje).
+O Viva HUB Pescar 2026, no programa todo, somou 244 participações, com alcance estimado de 2.240 jovens pelos professores. Obrigado, [@ a confirmar], pela parceria.
 Me segue que eu mostro como a gestão de projetos aparece fora do escritório também.`,
-  nota:`PENDENTE: (1) trocar [@ a confirmar] pelo @ oficial da Fundação (abrir projetopescar.org.br, ícone do Instagram no rodapé) e marcar também na foto; (2) colocar a foto dele dando aula; (3) desfocar ou cortar menores identificáveis; (4) não citar nome da escola. Números são do relatório público da Fundação (Viva HUB 2026, satisfação 93% com 43 respostas, se quiser usar). Não usar fotos do PDF com rostos de jovens. Carrossel: 3 telas. O exemplo de dados na tela 3 é ilustrativo, não é caso real de aluno.`}
+  nota:`PENDENTE: (0) confirmar que o método What / So what / Now what foi o da aula; (1) trocar [@ a confirmar] pelo @ oficial da Fundação (abrir projetopescar.org.br, ícone do Instagram no rodapé) e marcar também na foto; (2) colocar a foto dele dando aula; (3) desfocar ou cortar menores identificáveis; (4) não citar nome da escola; (5) preencher a cena real da tela 2 e a frase da legenda com algo que realmente aconteceu. Números são do relatório público da Fundação (Viva HUB 2026: 244 participações, alcance estimado de 2.240 jovens pelos professores). Não usar fotos do PDF com rostos de jovens. Carrossel: 3 telas; o centro é a experiência e a gratidão, o método ocupa só a tela 3.`}
 ];
 
 /* ---------- STORIES: o que postar em cada dia ---------- */
 const STORIES={
- "2026-12-15":[["Tarde","Foto dele dando aula no Projeto Pescar (menores de costas ou desfocados, sem nome de escola)","Sonho sem plano não sai do lugar. 3 perguntas: What (o que eu quero), So what (consigo?) e Now what (o que faço hoje). O método completo está no feed.",""],["Tarde","Print do slide de resultados do Viva HUB Pescar 2026 (244 participações, 2.240 jovens), sem rostos","Viva HUB Pescar 2026: 244 participações. Os professores estimam alcance de 2.240 jovens. Fonte: Fundação Projeto Pescar.","Enquete: “Você já foi voluntário?” Já fui / Quero ser"],["Noite","Card de texto ou foto simples","Obrigado à Fundação Projeto Pescar [@ a confirmar] pela parceria neste ano.","Marcar o @ da Fundação"]],
+ "2026-12-15":[["Tarde","Foto dele dando aula no Projeto Pescar (menores de costas ou desfocados, sem nome de escola)","Dei aula como voluntário no Projeto Pescar. Do sonho ao primeiro passo: [compartilhar o post].",""],["Tarde","Print do slide de resultados do Viva HUB Pescar 2026 (244 participações, 2.240 jovens), sem rostos","Viva HUB Pescar 2026: 244 participações. Os professores estimam alcance de 2.240 jovens. Fonte: Fundação Projeto Pescar.","Enquete: “Você já foi voluntário?” Já fui / Quero ser"],["Noite","Card de texto ou foto simples","Obrigado à Fundação Projeto Pescar [@ a confirmar] pela parceria neste ano.","Marcar o @ da Fundação"]],
  "2026-12-16":[["Manhã","Foto do café","Bom dia. Hoje tem vídeo: pra que serve um SGI?",""],["12h20","Compartilhar o vídeo de hoje (n:11)","Pra que serve um SGI? Vídeo novo no feed. Sua empresa tem SGI?","Enquete: Sua empresa tem SGI? Sim / Não / Não sei"],["Noite","Clip de 5 s da academia","Treino feito.",""]],
  "2026-12-17":[["Manhã","Foto do café","Pergunta de quinta: quem paga a câmera de monitoramento da rua? Amanhã eu explico um caminho ligado à iluminação pública.",""],["Tarde","Selfie no carro parado (sem gravar nada de trabalho na tela)","Você sabia que a contribuição de iluminação pode custear câmera de monitoramento? Amanhã eu explico como isso entra num contrato.","Enquete: Sabia / Não sabia"],["Noite","Clip de 5 s da natação","Quinta, natação. Treino na agenda acontece; treino de quando der, quase nunca.",""],["Tarde","Print da manchete da DQS Brasil (fonte visível), sem cortar o link","Notícia: certificados ISO 9001:2015 devem valer até 30/09/2029 (previsão, sujeita à confirmação). Fonte: DQS Brasil. Minha leitura: prazo longo não é desculpa pra deixar pra depois.","Enquete: “Sua empresa já fez gap analysis?” Sim / Ainda não"]],
- "2026-12-18":[["Manhã","Foto do café","Hoje: como a contribuição de iluminação pode entrar num contrato de PPP que já existe. Vídeo ao meio-dia.",""],["12h20","Compartilhar o vídeo de hoje (n:12)","Contribuição de iluminação pagando câmera: dois caminhos para isso entrar numa PPP que já existe. Vídeo novo no feed.","Enquete: “Você já viu videomonitoramento em contrato de iluminação?” Sim / Não"],["Noite","Print do relógio da corrida, com km e tempo","Treino feito. Amanhã: por que quem sai forte demais atrasa, na corrida e no projeto.",""]],
- "2026-12-19":[["Meio-dia","Clip de 5 s da natação","Sábado na piscina: ritmo constante rende mais que arrancada.",""],["12h20","Compartilhar o vídeo de hoje (n:13)","Prazo é ritmo, não arrancada. Vídeo novo: como conferir o ritmo de um projeto dividindo o prazo em marcos.","Slider: “Quantos km você corre por semana?”"],["Fim da tarde","Selfie ou foto do sábado","O que você faz pra desligar no fim de semana?","Caixinha de perguntas"],["Noite","Card de texto com a fonte (ABCIP, Panorama 2025)","Notícia: contratos de concessão de iluminação pública foram de 17 em 2019 para 146 em 2025, segundo a ABCIP (Panorama 2025). Fonte: Jovem Pan. Minha leitura: o setor cresceu rápido, e quem entende o contrato vai ter trabalho.","Enquete: “Sua cidade já tem PPP de iluminação?” Sim / Não sei"]],
- "2026-12-20":[["Manhã","Clip de 5 s do cardio","Domingo é dia de definir a semana: marmita, treino e agenda decididos antes de segunda.",""],["Tarde","Foto das marmitas prontas e clips do preparo (também servem de b-roll do n:16)","Cinco almoços prontos: escopo (lista de compras), prazo (domingo), entrega (a partir de quarta).","Enquete: “Você faz marmita?” Sim / Não"],["Noite","Foto do celular montado pra gravar","Dica de quem grava em lote: um bloco só de gravação poupa a semana inteira de montar cenário e se preparar.",""],["Tarde","Print da manchete (Crypto Briefing, 08/12), fonte visível","Notícia: guia da Anthropic diz que aprovação e revisão de segurança travam agente de IA mais que o protótipo. Fonte: Crypto Briefing. Minha leitura: em gestão é igual, o controle vem antes do piloto.","Enquete: “O que trava mais IA na sua empresa?” Aprovação / Falta de tempo"]],
+ "2026-12-18":[["Manhã","Foto do café","Hoje: como a contribuição de iluminação pode entrar num contrato de PPP que já existe. Vídeo ao meio-dia.",""],["12h20","Compartilhar o vídeo de hoje (n:12)","Contribuição de iluminação pagando câmera: dois caminhos para isso entrar numa PPP que já existe. Vídeo novo no feed.","Enquete: “Você já viu videomonitoramento em contrato de iluminação?” Sim / Não"],["Noite","Print do relógio da corrida, com km e tempo","[X] km em [X] min. Larguei forte demais e paguei no final. Amanhã eu conto.",""]],
+ "2026-12-19":[["Meio-dia","Clip de 5 s da natação","Sábado na piscina: [X] m em [X] min.",""],["12h20","Compartilhar o vídeo de hoje (n:13)","Larguei forte demais na corrida e paguei no km [X]. Vídeo novo no feed.","Slider: “Quantos km você corre por semana?”"],["Fim da tarde","Selfie ou foto do sábado","O que você faz pra desligar no fim de semana?","Caixinha de perguntas"],["Noite","Card de texto com a fonte (ABCIP, Panorama 2025)","Notícia: contratos de concessão de iluminação pública foram de 17 em 2019 para 146 em 2025, segundo a ABCIP (Panorama 2025). Fonte: Jovem Pan. Minha leitura: o setor cresceu rápido, e quem entende o contrato vai ter trabalho.","Enquete: “Sua cidade já tem PPP de iluminação?” Sim / Não sei"]],
+ "2026-12-20":[["Manhã","Clip de 5 s do cardio","Domingo: cardio e marmita.",""],["Tarde","Foto das marmitas prontas e clips do preparo (também servem de b-roll do n:16)","[5] almoços prontos em [X] horas.","Enquete: “Você faz marmita?” Sim / Não"],["Tarde","Compartilhar o post de hoje (n:20)","58% dizem que revisar o agente dá mais trabalho que fazer. Post novo no feed.",""],["Tarde","Print da manchete (Crypto Briefing, 08/12), fonte visível","Notícia: guia da Anthropic diz que aprovação e revisão de segurança travam agente de IA mais que o protótipo. Fonte: Crypto Briefing. Minha leitura: em gestão é igual, o controle vem antes do piloto.","Enquete: “O que trava mais IA na sua empresa?” Aprovação / Falta de tempo"]],
  "2026-12-21":[["Manhã","Foto do café","Segunda. Qual é a primeira tarefa da sua semana?","Caixinha de perguntas"],["Tarde","Clip da academia","Dica de segunda: comece a semana com uma tarefa pequena já feita. Isso ajuda a manter o ritmo.",""],["Noite","Print da tela de um agente sem dado (prepara o vídeo de amanhã)","Amanhã eu mostro o que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “Você usa IA no trabalho?” Uso / Ainda não"],["Meio-dia","Print da manchete (CNN Brasil, 15/12), fonte visível","Notícia: a PPP de esgoto de R$ 6,3 bi no Ceará foi a leilão de novo, com dois grupos apresentando propostas. Fonte: CNN Brasil. Minha leitura: o resultado depende também de como o edital reparte o risco.","Enquete: “Quem deve ficar com o risco?” Público / Privado"]],
  "2026-12-22":[["Manhã","Foto da mesa, sem tela legível","Hoje: o que dá para delegar à IA na gestão e o que continua sendo decisão sua.",""],["12h20","Compartilhar o vídeo de hoje (n:14)","O que a IA faz no meu trabalho e o que ela nunca vai fazer.","Enquete: “A IA deve decidir sozinha?” Não / Depende"],["Noite","Clip da academia","Treino feito. Constância vale mais que intensidade.",""],["Tarde","Print da manchete (Microsoft Message Center, 03/12), fonte visível","Notícia: o Planner Agent do Copilot passa a atribuir tarefas e resumir pendências. Fonte: Microsoft Message Center. Minha leitura: útil, mas quem cobra alguém confere antes o que a IA sugeriu.","Enquete: “Você deixaria a IA atribuir tarefas?” Sim / Não"]],
  "2026-12-23":[["Manhã","Foto do café","Hoje: por que aditivo com escopo demais costuma travar no controle.",""],["12h20","Compartilhar o vídeo de hoje (n:15)","Aditivo com muita coisa nova de uma vez: arroz e feijão primeiro.","Caixinha: “Qual dúvida você tem sobre PPP de iluminação?”"],["Noite","Clip de 5 s da natação ou da corrida (opcional)","Fim de ano: separe 15 minutos para listar o que você entregou em 2026. Amanhã deixo 3 perguntas para isso.",""],["Tarde","Card de texto (não usar print da manchete: traz o nome da cidade)","Notícia: em 27/11 um consórcio venceu o leilão de uma concessão de iluminação pública na B3. Fonte: B3. Minha leitura: depois do leilão começa a parte difícil, que é entregar o contrato.","Enquete: “Você acompanha leilão de PPP?” Sim / Não"]],
- "2026-12-24":[["Tarde","Foto pessoal, sem tela de trabalho","Feliz Natal. No feed: balanço do ano em 3 perguntas. O que entreguei, o que travou e o que mudo em 2027.","Enquete: “Você faz balanço de fim de ano?” Faço / Nunca fiz"]],
- "2026-12-26":[["Meio-dia","Clip de 5 s da natação","Sábado na piscina. Pós-Natal, volte à rotina pelo mínimo: 20 minutos de treino contam.",""],["12h20","Compartilhar o vídeo de hoje (n:16)","Escopo, prazo e entrega: as 3 perguntas de qualquer projeto, aplicadas a uma marmita. Vídeo novo.","Enquete: “Você planeja a semana no domingo?” Sim / Não"],["Fim da tarde","Selfie ou foto do dia","Pós-Natal: o que você faz pra voltar à rotina?","Caixinha de perguntas"],["Tarde","Print da manchete (TechCrunch, 02/12), fonte visível","Notícia: a OpenAI liberou o agente Dots no ChatGPT Plus. Fonte: TechCrunch. Minha leitura: com agente, o que importa é conseguir ver o que ele fez.","Enquete: “Você já usou agente de IA?” Já / Ainda não"]],
- "2026-12-27":[["Manhã","Clip de 5 s do cardio","Domingo: cardio e marmita. Amanhã sai o checklist de transição da ISO 9001:2026.",""],["12h20","Compartilhar o vídeo de hoje (n:18)","Poste, LED, telegestão, câmera e sensor: como a PPP de iluminação virou plataforma, em um vídeo.","Caixinha: “O que você quer ver em 2027?”"],["Tarde","Foto das marmitas e clips do preparo","Marmita pronta. Lista de compras fechada antes de ir ao mercado: o que não está na lista não entra.",""],["Noite","Foto do dia","Balanço de 2026 em 3 perguntas: o que entreguei, o que travou e o que mudo. Responda para você, no papel.",""]],
+ "2026-12-24":[["Tarde","Foto pessoal, sem tela de trabalho","Feliz Natal. Comecei este perfil do zero em novembro e hoje são [conferir nº] seguidores. Em 2027 vem mais IA, ISO e PPP na prática.","Figurinha de link do post n:22"]],
+ "2026-12-26":[["Meio-dia","Clip de 5 s da natação","Sábado na piscina. Pós-Natal, volte à rotina pelo mínimo: 20 minutos de treino contam.",""],["12h20","Compartilhar o vídeo de hoje (n:16)","Domingo: [X] horas, [5] almoços e uma lista de compras. Vídeo novo no feed.","Enquete: “Você planeja a semana no domingo?” Sim / Não"],["Fim da tarde","Selfie ou foto do dia","Pós-Natal: o que você faz pra voltar à rotina?","Caixinha de perguntas"],["Tarde","Print da manchete (TechCrunch, 02/12), fonte visível","Notícia: a OpenAI liberou o agente Dots no ChatGPT Plus. Fonte: TechCrunch. Minha leitura: com agente, o que importa é conseguir ver o que ele fez.","Enquete: “Você já usou agente de IA?” Já / Ainda não"]],
+ "2026-12-27":[["Manhã","Clip de 5 s do cardio","Domingo: cardio e marmita. Amanhã sai o checklist de transição da ISO 9001:2026.",""],["12h20","Compartilhar o vídeo de hoje (n:18)","Poste, LED, telegestão, câmera e sensor: como a PPP de iluminação virou plataforma, em um vídeo.","Caixinha: “O que você quer ver em 2027?”"],["Tarde","Foto das marmitas e clips do preparo","Marmita pronta: [X] potes, [X] horas.",""],["Noite","Foto do dia","Balanço rápido de 2026: do zero a [conferir nº] seguidores. O que vem: mais IA, ISO e PPP na prática.",""]],
  "2026-12-28":[["Manhã","Foto do café","Hoje: ISO 9001:2026. A pergunta que vem antes de qualquer ajuste no sistema: qual é o prazo combinado com o certificador?",""],["12h20","Compartilhar o vídeo de hoje (n:17)","ISO 9001:2026: o checklist prático até a auditoria.","Enquete: “Sua empresa já combinou a transição com o certificador?” Sim / Não"],["Fim do dia","Foto da mesa ou do caderno, sem dado legível","Checklist no ar. O primeiro passo é falar com o certificador.","Caixinha: “Qual dúvida você tem sobre a transição da ISO 9001?”"]],
 };
 
